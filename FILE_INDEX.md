@@ -1,5 +1,8 @@
 # Source and evidence index
 
+- [Technical details and results](DETAILS.md)
+- [Gazebo and RViz recording](Simulation/Go2_Gazebo_RViz.mp4)
+
 [Mission overview](README.md)
 
 ## Offline replay and chart generation

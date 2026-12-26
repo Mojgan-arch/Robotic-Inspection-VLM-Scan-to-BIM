@@ -12,3 +12,8 @@ From the repository root, install [the offline dependencies](../requirements.txt
 
 - [hall](hall/)
 - [simulation_validation](simulation_validation/)
+
+
+## Simulation recording
+
+[Go2 in Gazebo and RViz](Go2_Gazebo_RViz.mp4) shows the simulation interface. Use the [measurement tables](../DETAILS.md) for quantitative comparisons. Screen playback timing is independent of the sensor timestamps.

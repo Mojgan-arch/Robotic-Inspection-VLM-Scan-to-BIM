@@ -30,3 +30,8 @@ def equipment(radius=1.6, height=5.0, scale=1.0):
 |---|---|---|---|---|---|
 | Industrial pump hall | [Source](hall/equipment.py#L19-L29) | hall/equipment.py | equipment | 19–29 | Python and IfcOpenShell |
 
+
+
+## Simulation recording
+
+[Go2 in Gazebo and RViz](Go2_Gazebo_RViz.mp4) shows the simulation interface. Use the [measurement tables](../DETAILS.md) for quantitative comparisons. Screen playback timing is independent of the sensor timestamps.

@@ -1,20 +1,34 @@
 ## Autonomous Robotic Inspection using Vision-Language Models (VLM) and Scan-to-BIM
 
-A simulated Unitree Go2 searches an industrial pump hall, identifies **P-01** from its equipment plate and captures the pump from three positions. The pipeline combines the images and depth measurements to reconstruct the pump, its supports and nearby pipe connections as an **IFC4 model**.
+We added a [numbered identification plate](Robotics/scan_bim_bringup/mission01/inspection_v3_1/plates.py) to each of the four pumps in the simulated hall. The labels run from **P-01** to **P-04**. The letter **P** stands for pump, and **01** identifies Pump 1, the target of this inspection.
 
-One observation was ambiguous. The robot retained that capture after an odometry interruption, then collected two more views. Both confirmed the asset identity. Geometry refinement reduced the mean absolute error across 37 dimensions from **5.80 to 2.84 mm** in this scene.
+A simulated Unitree Go2 captures three views of the target. The vision-language model reads the plates in the camera images to verify the pump’s identity. The pipeline combines the images and depth measurements to reconstruct the pump, its supports and nearby pipe connections as an **IFC4 model**.
 
-[Robot navigation](Robotics/) · [VLM inspection](VLM/) · [Scan-to-BIM](Scan-to-BIM/) · [Results and data](Evaluation/) · [Download IFC4](Scan-to-BIM/P01.ifc)
+[Robot navigation](Robotics/) · [VLM inspection](VLM/) · [Scan-to-BIM](Scan-to-BIM/) · [Technical details and results](DETAILS.md) · [Download IFC4](Scan-to-BIM/P01.ifc)
 
-## Mission Video
+## Mission videos
 
-<!-- mission-media -->
-[![Go2 approaching P-01 in the simulated pump hall](Blender/mission.png)](Blender/P01_GitHub.mp4)
+### ROS 2 navigation in Gazebo and RViz
 
-**[Watch the mission film](Blender/P01_GitHub.mp4)** · 48 seconds · 720p · MP4
-<!-- /mission-media -->
+Gazebo simulates the Go2 walking through the pump hall. RViz shows the sensor data as the robot moves, so you can compare the robot’s surroundings with its map.
 
-*Blender reconstruction of the Gazebo mission. The replay shows recorded decisions and edited motion. The inspection images below come from the simulated onboard camera.*
+<div align="center">
+
+https://github.com/user-attachments/assets/248dbc1a-a297-4df6-9f93-ec8fade4e239
+
+</div>
+
+---
+
+### Mission replay and Scan-to-BIM
+
+The replay follows the robot to P-01, highlights recorded VLM decisions and shows how three RGB-D views become an IFC4 model.
+
+<div align="center">
+
+https://github.com/user-attachments/assets/f8f40363-5afa-487c-9b60-71650df8ead2
+
+</div>
 
 ## 1. Go2 navigation and sensor capture
 
@@ -28,7 +42,7 @@ One observation was ambiguous. The robot retained that capture after an odometry
 
 The path uses edited odometry and omits the gap between sessions. The chart counts recorded LiDAR returns within eight metres. The pump surfaces are fitted separately from D455 depth. [Inspect the navigation policy](Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/) · [Recovery logic](Robotics/scan_bim_bringup/mission01/inspection_resume/) · [Decision log](Blender/blender_film/evidence.json)
 
-## 2. Vision-language inspection
+## 2. VLM inspection
 
 The local model reads the plate three times per image. A view needs two matching reads and no conflicting identity. Two distinct images must then agree on P-01, with at least 35 cm of camera separation and at most 30 cm disagreement between pedestal estimates.
 
@@ -52,20 +66,6 @@ The pipeline registers the RGB-D views, groups surface samples and fits boxes, c
 | [![Registered hall plan](Scan-to-BIM/plan.svg)](Scan-to-BIM/plan.svg) | [![Observed and fitted radii](Scan-to-BIM/sections.svg)](Scan-to-BIM/sections.svg) |
 
 [Point cloud to solids](Scan-to-BIM/scan_to_bim/) · [Pipe reconstruction](Scan-to-BIM/pipe_reconstruction/) · [Refinement method](Scan-to-BIM/geometry_refinement/)
-
-## Simulation results
-
-![Before and after geometry refinement](Evaluation/errors.svg)
-
-| Measurement | Before | After | Reduction |
-|---|---:|---:|---:|
-| Centre RMSE · 16 solids | 8.49 mm | 3.11 mm | 63.4% |
-| Dimension MAE · 37 sizes | 5.80 mm | 2.84 mm | 51.1% |
-| Largest dimension error | 50.00 mm | 14.35 mm | 71.3% |
-
-All five internal connections matched as undirected pairs. The largest remaining dimension error was the casing foot width. The inspection returned **TAG_MATCH** and **COMPLETE** under the simulation rules. Formal approval remains false.
-
-[All 37 measurements](Evaluation/dimensions.csv) · [Machine-readable results](Evaluation/results.json) · [Ablation and reliability](Evaluation/)
 
 ## Technologies
 
@@ -100,7 +100,4 @@ The offline replay uses the [original capture archive](Robotics/onboard.zip) and
 
 [Simulation assets](Simulation/) · [Film production](Blender/) · [Code walkthrough](CODE_WALKTHROUGH.md) · [Mathematics](MATH_EXPLANATION.md)
 
-## Limitations
-
-This development benchmark uses one resumed simulation. The same scene informed refinement and evaluation. Wall geometry supplied registration controls. The east wall band had a 376 mm 95th-percentile residual, so the component errors should not be interpreted as whole-building accuracy. Flow direction, downstream piping and hardware operation remain unverified. A useful next test would repeat acquisition in an unseen layout with independently labelled assets.
-
+[Read the measurement methods, results and limitations in DETAILS.md](DETAILS.md)
