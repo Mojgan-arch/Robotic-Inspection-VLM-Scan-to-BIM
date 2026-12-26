@@ -25,7 +25,7 @@ def chart(path,title,subtitle,rows,scale,unit):
     (root/path).write_text("".join(out)+"</svg>",encoding="utf8")
 
 def build():
-    meta = read("Blender/blender_film/evidence.json")
+    meta = read("Simulation Blender/blender_film/evidence.json")
     scans = meta["scans"]
     assert len(meta["events"])==44 and len(scans)==3
     chart("Robotics/returns.svg","LiDAR returns at the inspection stops","Velodyne   /   8 m range   /   common scale from 0 to 7,000 returns",

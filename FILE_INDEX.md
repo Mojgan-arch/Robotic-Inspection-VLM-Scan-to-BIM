@@ -1,7 +1,7 @@
 # Source and evidence index
 
 - [Technical details and results](DETAILS.md)
-- [Gazebo and RViz recording](Simulation/Go2_Gazebo_RViz.mp4)
+- [Gazebo and RViz recording](Simulation%20Rviz_Gazebo/Go2_Gazebo_RViz.mp4)
 
 [Mission overview](README.md)
 
@@ -434,109 +434,109 @@
 - [Evaluation/results.json](<Evaluation/results.json>)  Structured data
 ## Industrial pump hall
 
-- [Simulation/CODE_WALKTHROUGH.md](<Simulation/CODE_WALKTHROUGH.md>)  Documentation
-- [Simulation/hall/__init__.py](<Simulation/hall/__init__.py>)  
-- [Simulation/hall/access.py](<Simulation/hall/access.py>)  read_bounds, clearance, routes_for, audit, flight_path, flight_audit, terrain_margins, plan
-- [Simulation/hall/CODE_WALKTHROUGH.md](<Simulation/hall/CODE_WALKTHROUGH.md>)  Documentation
-- [Simulation/hall/discharge.py](<Simulation/hall/discharge.py>)  rack_boxes, route, attach_supports, check_supports
-- [Simulation/hall/equipment.py](<Simulation/hall/equipment.py>)  Machine, equipment, layout, solids, add_equipment
-- [Simulation/hall/export_hall.py](<Simulation/hall/export_hall.py>)  meshes, world, publish
-- [Simulation/hall/MATH_EXPLANATION.md](<Simulation/hall/MATH_EXPLANATION.md>)  Documentation
-- [Simulation/hall/piping.py](<Simulation/hall/piping.py>)  guid, add_piping, verify_network
-- [Simulation/hall/README.md](<Simulation/hall/README.md>)  Documentation
-- [Simulation/hall/reference.py](<Simulation/hall/reference.py>)  envelope, framed_hall, build, verify, main
-- [Simulation/hall/services.py](<Simulation/hall/services.py>)  add_services, verify_services
-- [Simulation/hall/terrain.py](<Simulation/hall/terrain.py>)  add_terrain, verify_terrain, finalize
-- [Simulation/hall/viewer.html](<Simulation/hall/viewer.html>)  
-- [Simulation/hall_v07.ifc](<Simulation/hall_v07.ifc>)  IFC model
-- [Simulation/MATH_EXPLANATION.md](<Simulation/MATH_EXPLANATION.md>)  Documentation
-- [Simulation/README.md](<Simulation/README.md>)  Documentation
-- [Simulation/simulation_validation/check_hall.py](<Simulation/simulation_validation/check_hall.py>)  shift, prepare, pose, run_case, main
-- [Simulation/simulation_validation/CODE_WALKTHROUGH.md](<Simulation/simulation_validation/CODE_WALKTHROUGH.md>)  Documentation
-- [Simulation/simulation_validation/MATH_EXPLANATION.md](<Simulation/simulation_validation/MATH_EXPLANATION.md>)  Documentation
-- [Simulation/simulation_validation/README.md](<Simulation/simulation_validation/README.md>)  Documentation
+- [Simulation Rviz_Gazebo/CODE_WALKTHROUGH.md](<Simulation Rviz_Gazebo/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Rviz_Gazebo/hall/__init__.py](<Simulation Rviz_Gazebo/hall/__init__.py>)
+- [Simulation Rviz_Gazebo/hall/access.py](<Simulation Rviz_Gazebo/hall/access.py>)  read_bounds, clearance, routes_for, audit, flight_path, flight_audit, terrain_margins, plan
+- [Simulation Rviz_Gazebo/hall/CODE_WALKTHROUGH.md](<Simulation Rviz_Gazebo/hall/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Rviz_Gazebo/hall/discharge.py](<Simulation Rviz_Gazebo/hall/discharge.py>)  rack_boxes, route, attach_supports, check_supports
+- [Simulation Rviz_Gazebo/hall/equipment.py](<Simulation Rviz_Gazebo/hall/equipment.py>)  Machine, equipment, layout, solids, add_equipment
+- [Simulation Rviz_Gazebo/hall/export_hall.py](<Simulation Rviz_Gazebo/hall/export_hall.py>)  meshes, world, publish
+- [Simulation Rviz_Gazebo/hall/MATH_EXPLANATION.md](<Simulation Rviz_Gazebo/hall/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Rviz_Gazebo/hall/piping.py](<Simulation Rviz_Gazebo/hall/piping.py>)  guid, add_piping, verify_network
+- [Simulation Rviz_Gazebo/hall/README.md](<Simulation Rviz_Gazebo/hall/README.md>)  Documentation
+- [Simulation Rviz_Gazebo/hall/reference.py](<Simulation Rviz_Gazebo/hall/reference.py>)  envelope, framed_hall, build, verify, main
+- [Simulation Rviz_Gazebo/hall/services.py](<Simulation Rviz_Gazebo/hall/services.py>)  add_services, verify_services
+- [Simulation Rviz_Gazebo/hall/terrain.py](<Simulation Rviz_Gazebo/hall/terrain.py>)  add_terrain, verify_terrain, finalize
+- [Simulation Rviz_Gazebo/hall/viewer.html](<Simulation Rviz_Gazebo/hall/viewer.html>)
+- [Simulation Rviz_Gazebo/hall_v07.ifc](<Simulation Rviz_Gazebo/hall_v07.ifc>)  IFC model
+- [Simulation Rviz_Gazebo/MATH_EXPLANATION.md](<Simulation Rviz_Gazebo/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Rviz_Gazebo/README.md](<Simulation Rviz_Gazebo/README.md>)  Documentation
+- [Simulation Rviz_Gazebo/simulation_validation/check_hall.py](<Simulation Rviz_Gazebo/simulation_validation/check_hall.py>)  shift, prepare, pose, run_case, main
+- [Simulation Rviz_Gazebo/simulation_validation/CODE_WALKTHROUGH.md](<Simulation Rviz_Gazebo/simulation_validation/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Rviz_Gazebo/simulation_validation/MATH_EXPLANATION.md](<Simulation Rviz_Gazebo/simulation_validation/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Rviz_Gazebo/simulation_validation/README.md](<Simulation Rviz_Gazebo/simulation_validation/README.md>)  Documentation
 ## Mission film and visual evidence
 
-- [Blender/blender_bim/CODE_WALKTHROUGH.md](<Blender/blender_bim/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/blender_bim/MATH_EXPLANATION.md](<Blender/blender_bim/MATH_EXPLANATION.md>)  Documentation
-- [Blender/blender_bim/prepare.py](<Blender/blender_bim/prepare.py>)  cloud, primitives, extract
-- [Blender/blender_bim/README.md](<Blender/blender_bim/README.md>)  Documentation
-- [Blender/blender_bim/run.sh](<Blender/blender_bim/run.sh>)  Shell entry point
-- [Blender/blender_bim/scene.py](<Blender/blender_bim/scene.py>)  lines, show, build
-- [Blender/blender_bim/test_bim.py](<Blender/blender_bim/test_bim.py>)  TestBIM
-- [Blender/blender_evidence/CODE_WALKTHROUGH.md](<Blender/blender_evidence/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/blender_evidence/MATH_EXPLANATION.md](<Blender/blender_evidence/MATH_EXPLANATION.md>)  Documentation
-- [Blender/blender_evidence/prepare.py](<Blender/blender_evidence/prepare.py>)  build
-- [Blender/blender_evidence/README.md](<Blender/blender_evidence/README.md>)  Documentation
-- [Blender/blender_evidence/replay.py](<Blender/blender_evidence/replay.py>)  window, material, overlay, main
-- [Blender/blender_evidence/run.sh](<Blender/blender_evidence/run.sh>)  Shell entry point
-- [Blender/blender_evidence/test_evidence.py](<Blender/blender_evidence/test_evidence.py>)  Evidence
-- [Blender/blender_film/A.npy](<Blender/blender_film/A.npy>)  NumPy array
-- [Blender/blender_film/B.npy](<Blender/blender_film/B.npy>)  NumPy array
-- [Blender/blender_film/C.npy](<Blender/blender_film/C.npy>)  NumPy array
-- [Blender/blender_film/CODE_WALKTHROUGH.md](<Blender/blender_film/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/blender_film/evidence.json](<Blender/blender_film/evidence.json>)  Structured data
-- [Blender/blender_film/film.py](<Blender/blender_film/film.py>)  timeline, select_sources, valid, encode, main
-- [Blender/blender_film/Go2_BIM_07.zip](<Blender/blender_film/Go2_BIM_07.zip>)  Input archive
-- [Blender/blender_film/graphics.py](<Blender/blender_film/graphics.py>)  ink, returns, Display
-- [Blender/blender_film/layout.py](<Blender/blender_film/layout.py>)  shot
-- [Blender/blender_film/MATH_EXPLANATION.md](<Blender/blender_film/MATH_EXPLANATION.md>)  Documentation
-- [Blender/blender_film/poses.csv](<Blender/blender_film/poses.csv>)  Tabular observations or parameters
-- [Blender/blender_film/README.md](<Blender/blender_film/README.md>)  Documentation
-- [Blender/blender_film/render.py](<Blender/blender_film/render.py>)  device, title, camera, render, reframe
-- [Blender/blender_film/run.sh](<Blender/blender_film/run.sh>)  Shell entry point
-- [Blender/blender_film/sightlines.py](<Blender/blender_film/sightlines.py>)  blocked, check
-- [Blender/blender_film/test_film.py](<Blender/blender_film/test_film.py>)  FilmTests
-- [Blender/blender_film/test_framing.py](<Blender/blender_film/test_framing.py>)  FramingTests
-- [Blender/blender_film/test_graphics.py](<Blender/blender_film/test_graphics.py>)  GraphicsTests
-- [Blender/blender_film/test_layout.py](<Blender/blender_film/test_layout.py>)  project, Layout
-- [Blender/blender_film/walk.csv](<Blender/blender_film/walk.csv>)  Tabular observations or parameters
-- [Blender/blender_forward/CODE_WALKTHROUGH.md](<Blender/blender_forward/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/blender_forward/forward.py](<Blender/blender_forward/forward.py>)  axes, forward, build
-- [Blender/blender_forward/MATH_EXPLANATION.md](<Blender/blender_forward/MATH_EXPLANATION.md>)  Documentation
-- [Blender/blender_forward/README.md](<Blender/blender_forward/README.md>)  Documentation
-- [Blender/blender_forward/run.sh](<Blender/blender_forward/run.sh>)  Shell entry point
-- [Blender/blender_forward/verify.py](<Blender/blender_forward/verify.py>)  blocked
-- [Blender/blender_forward/views.py](<Blender/blender_forward/views.py>)  camera, locator, main
-- [Blender/blender_go2/check.py](<Blender/blender_go2/check.py>)  
-- [Blender/blender_go2/CODE_WALKTHROUGH.md](<Blender/blender_go2/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/blender_go2/MATH_EXPLANATION.md](<Blender/blender_go2/MATH_EXPLANATION.md>)  Documentation
-- [Blender/blender_go2/README.md](<Blender/blender_go2/README.md>)  Documentation
-- [Blender/blender_go2/rig.py](<Blender/blender_go2/rig.py>)  dae, load, plan, build
-- [Blender/blender_go2/run.sh](<Blender/blender_go2/run.sh>)  Shell entry point
-- [Blender/blender_hall/CODE_WALKTHROUGH.md](<Blender/blender_hall/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/blender_hall/hall.py](<Blender/blender_hall/hall.py>)  pose, geometry, load, summary, build
-- [Blender/blender_hall/MATH_EXPLANATION.md](<Blender/blender_hall/MATH_EXPLANATION.md>)  Documentation
-- [Blender/blender_hall/README.md](<Blender/blender_hall/README.md>)  Documentation
-- [Blender/blender_lighting/check.py](<Blender/blender_lighting/check.py>)  obstruction
-- [Blender/blender_lighting/CODE_WALKTHROUGH.md](<Blender/blender_lighting/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/blender_lighting/lighting.py](<Blender/blender_lighting/lighting.py>)  finish, style, lighting, run
-- [Blender/blender_lighting/MATH_EXPLANATION.md](<Blender/blender_lighting/MATH_EXPLANATION.md>)  Documentation
-- [Blender/blender_lighting/README.md](<Blender/blender_lighting/README.md>)  Documentation
-- [Blender/blender_lighting/run.sh](<Blender/blender_lighting/run.sh>)  Shell entry point
-- [Blender/blender_realism/check.py](<Blender/blender_realism/check.py>)  
-- [Blender/blender_realism/CODE_WALKTHROUGH.md](<Blender/blender_realism/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/blender_realism/MATH_EXPLANATION.md](<Blender/blender_realism/MATH_EXPLANATION.md>)  Documentation
-- [Blender/blender_realism/README.md](<Blender/blender_realism/README.md>)  Documentation
-- [Blender/blender_realism/realism.py](<Blender/blender_realism/realism.py>)  region, watts, shader, apply, main
-- [Blender/blender_realism/run.sh](<Blender/blender_realism/run.sh>)  Shell entry point
-- [Blender/blender_trajectory/animate.py](<Blender/blender_trajectory/animate.py>)  read, pose, apply, main
-- [Blender/blender_trajectory/CODE_WALKTHROUGH.md](<Blender/blender_trajectory/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/blender_trajectory/MATH_EXPLANATION.md](<Blender/blender_trajectory/MATH_EXPLANATION.md>)  Documentation
-- [Blender/blender_trajectory/prepare.py](<Blender/blender_trajectory/prepare.py>)  load, smooth, reconstruct, save
-- [Blender/blender_trajectory/README.md](<Blender/blender_trajectory/README.md>)  Documentation
-- [Blender/blender_trajectory/route.py](<Blender/blender_trajectory/route.py>)  panel
-- [Blender/blender_trajectory/run.sh](<Blender/blender_trajectory/run.sh>)  Shell entry point
-- [Blender/blender_trajectory/test_track.py](<Blender/blender_trajectory/test_track.py>)  Replay
-- [Blender/blender_walk/animate_walk.py](<Blender/blender_walk/animate_walk.py>)  read, bake, camera, main
-- [Blender/blender_walk/CODE_WALKTHROUGH.md](<Blender/blender_walk/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/blender_walk/gait.py](<Blender/blender_walk/gait.py>)  rot, clean, solve, fk, leg_pose, steps, foot, generate
-- [Blender/blender_walk/MATH_EXPLANATION.md](<Blender/blender_walk/MATH_EXPLANATION.md>)  Documentation
-- [Blender/blender_walk/README.md](<Blender/blender_walk/README.md>)  Documentation
-- [Blender/blender_walk/run.sh](<Blender/blender_walk/run.sh>)  Shell entry point
-- [Blender/blender_walk/test_walk.py](<Blender/blender_walk/test_walk.py>)  
-- [Blender/CODE_WALKTHROUGH.md](<Blender/CODE_WALKTHROUGH.md>)  Documentation
-- [Blender/MATH_EXPLANATION.md](<Blender/MATH_EXPLANATION.md>)  Documentation
-- [Blender/P01_GitHub.mp4](<Blender/P01_GitHub.mp4>)  Mission film (MP4)
-- [Blender/mission.png](<Blender/mission.png>)  Image
-- [Blender/README.md](<Blender/README.md>)  Documentation
+- [Simulation Blender/blender_bim/CODE_WALKTHROUGH.md](<Simulation Blender/blender_bim/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/blender_bim/MATH_EXPLANATION.md](<Simulation Blender/blender_bim/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/blender_bim/prepare.py](<Simulation Blender/blender_bim/prepare.py>)  cloud, primitives, extract
+- [Simulation Blender/blender_bim/README.md](<Simulation Blender/blender_bim/README.md>)  Documentation
+- [Simulation Blender/blender_bim/run.sh](<Simulation Blender/blender_bim/run.sh>)  Shell entry point
+- [Simulation Blender/blender_bim/scene.py](<Simulation Blender/blender_bim/scene.py>)  lines, show, build
+- [Simulation Blender/blender_bim/test_bim.py](<Simulation Blender/blender_bim/test_bim.py>)  TestBIM
+- [Simulation Blender/blender_evidence/CODE_WALKTHROUGH.md](<Simulation Blender/blender_evidence/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/blender_evidence/MATH_EXPLANATION.md](<Simulation Blender/blender_evidence/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/blender_evidence/prepare.py](<Simulation Blender/blender_evidence/prepare.py>)  build
+- [Simulation Blender/blender_evidence/README.md](<Simulation Blender/blender_evidence/README.md>)  Documentation
+- [Simulation Blender/blender_evidence/replay.py](<Simulation Blender/blender_evidence/replay.py>)  window, material, overlay, main
+- [Simulation Blender/blender_evidence/run.sh](<Simulation Blender/blender_evidence/run.sh>)  Shell entry point
+- [Simulation Blender/blender_evidence/test_evidence.py](<Simulation Blender/blender_evidence/test_evidence.py>)  Evidence
+- [Simulation Blender/blender_film/A.npy](<Simulation Blender/blender_film/A.npy>)  NumPy array
+- [Simulation Blender/blender_film/B.npy](<Simulation Blender/blender_film/B.npy>)  NumPy array
+- [Simulation Blender/blender_film/C.npy](<Simulation Blender/blender_film/C.npy>)  NumPy array
+- [Simulation Blender/blender_film/CODE_WALKTHROUGH.md](<Simulation Blender/blender_film/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/blender_film/evidence.json](<Simulation Blender/blender_film/evidence.json>)  Structured data
+- [Simulation Blender/blender_film/film.py](<Simulation Blender/blender_film/film.py>)  timeline, select_sources, valid, encode, main
+- [Simulation Blender/blender_film/Go2_BIM_07.zip](<Simulation Blender/blender_film/Go2_BIM_07.zip>)  Input archive
+- [Simulation Blender/blender_film/graphics.py](<Simulation Blender/blender_film/graphics.py>)  ink, returns, Display
+- [Simulation Blender/blender_film/layout.py](<Simulation Blender/blender_film/layout.py>)  shot
+- [Simulation Blender/blender_film/MATH_EXPLANATION.md](<Simulation Blender/blender_film/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/blender_film/poses.csv](<Simulation Blender/blender_film/poses.csv>)  Tabular observations or parameters
+- [Simulation Blender/blender_film/README.md](<Simulation Blender/blender_film/README.md>)  Documentation
+- [Simulation Blender/blender_film/render.py](<Simulation Blender/blender_film/render.py>)  device, title, camera, render, reframe
+- [Simulation Blender/blender_film/run.sh](<Simulation Blender/blender_film/run.sh>)  Shell entry point
+- [Simulation Blender/blender_film/sightlines.py](<Simulation Blender/blender_film/sightlines.py>)  blocked, check
+- [Simulation Blender/blender_film/test_film.py](<Simulation Blender/blender_film/test_film.py>)  FilmTests
+- [Simulation Blender/blender_film/test_framing.py](<Simulation Blender/blender_film/test_framing.py>)  FramingTests
+- [Simulation Blender/blender_film/test_graphics.py](<Simulation Blender/blender_film/test_graphics.py>)  GraphicsTests
+- [Simulation Blender/blender_film/test_layout.py](<Simulation Blender/blender_film/test_layout.py>)  project, Layout
+- [Simulation Blender/blender_film/walk.csv](<Simulation Blender/blender_film/walk.csv>)  Tabular observations or parameters
+- [Simulation Blender/blender_forward/CODE_WALKTHROUGH.md](<Simulation Blender/blender_forward/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/blender_forward/forward.py](<Simulation Blender/blender_forward/forward.py>)  axes, forward, build
+- [Simulation Blender/blender_forward/MATH_EXPLANATION.md](<Simulation Blender/blender_forward/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/blender_forward/README.md](<Simulation Blender/blender_forward/README.md>)  Documentation
+- [Simulation Blender/blender_forward/run.sh](<Simulation Blender/blender_forward/run.sh>)  Shell entry point
+- [Simulation Blender/blender_forward/verify.py](<Simulation Blender/blender_forward/verify.py>)  blocked
+- [Simulation Blender/blender_forward/views.py](<Simulation Blender/blender_forward/views.py>)  camera, locator, main
+- [Simulation Blender/blender_go2/check.py](<Simulation Blender/blender_go2/check.py>)
+- [Simulation Blender/blender_go2/CODE_WALKTHROUGH.md](<Simulation Blender/blender_go2/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/blender_go2/MATH_EXPLANATION.md](<Simulation Blender/blender_go2/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/blender_go2/README.md](<Simulation Blender/blender_go2/README.md>)  Documentation
+- [Simulation Blender/blender_go2/rig.py](<Simulation Blender/blender_go2/rig.py>)  dae, load, plan, build
+- [Simulation Blender/blender_go2/run.sh](<Simulation Blender/blender_go2/run.sh>)  Shell entry point
+- [Simulation Blender/blender_hall/CODE_WALKTHROUGH.md](<Simulation Blender/blender_hall/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/blender_hall/hall.py](<Simulation Blender/blender_hall/hall.py>)  pose, geometry, load, summary, build
+- [Simulation Blender/blender_hall/MATH_EXPLANATION.md](<Simulation Blender/blender_hall/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/blender_hall/README.md](<Simulation Blender/blender_hall/README.md>)  Documentation
+- [Simulation Blender/blender_lighting/check.py](<Simulation Blender/blender_lighting/check.py>)  obstruction
+- [Simulation Blender/blender_lighting/CODE_WALKTHROUGH.md](<Simulation Blender/blender_lighting/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/blender_lighting/lighting.py](<Simulation Blender/blender_lighting/lighting.py>)  finish, style, lighting, run
+- [Simulation Blender/blender_lighting/MATH_EXPLANATION.md](<Simulation Blender/blender_lighting/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/blender_lighting/README.md](<Simulation Blender/blender_lighting/README.md>)  Documentation
+- [Simulation Blender/blender_lighting/run.sh](<Simulation Blender/blender_lighting/run.sh>)  Shell entry point
+- [Simulation Blender/blender_realism/check.py](<Simulation Blender/blender_realism/check.py>)
+- [Simulation Blender/blender_realism/CODE_WALKTHROUGH.md](<Simulation Blender/blender_realism/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/blender_realism/MATH_EXPLANATION.md](<Simulation Blender/blender_realism/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/blender_realism/README.md](<Simulation Blender/blender_realism/README.md>)  Documentation
+- [Simulation Blender/blender_realism/realism.py](<Simulation Blender/blender_realism/realism.py>)  region, watts, shader, apply, main
+- [Simulation Blender/blender_realism/run.sh](<Simulation Blender/blender_realism/run.sh>)  Shell entry point
+- [Simulation Blender/blender_trajectory/animate.py](<Simulation Blender/blender_trajectory/animate.py>)  read, pose, apply, main
+- [Simulation Blender/blender_trajectory/CODE_WALKTHROUGH.md](<Simulation Blender/blender_trajectory/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/blender_trajectory/MATH_EXPLANATION.md](<Simulation Blender/blender_trajectory/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/blender_trajectory/prepare.py](<Simulation Blender/blender_trajectory/prepare.py>)  load, smooth, reconstruct, save
+- [Simulation Blender/blender_trajectory/README.md](<Simulation Blender/blender_trajectory/README.md>)  Documentation
+- [Simulation Blender/blender_trajectory/route.py](<Simulation Blender/blender_trajectory/route.py>)  panel
+- [Simulation Blender/blender_trajectory/run.sh](<Simulation Blender/blender_trajectory/run.sh>)  Shell entry point
+- [Simulation Blender/blender_trajectory/test_track.py](<Simulation Blender/blender_trajectory/test_track.py>)  Replay
+- [Simulation Blender/blender_walk/animate_walk.py](<Simulation Blender/blender_walk/animate_walk.py>)  read, bake, camera, main
+- [Simulation Blender/blender_walk/CODE_WALKTHROUGH.md](<Simulation Blender/blender_walk/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/blender_walk/gait.py](<Simulation Blender/blender_walk/gait.py>)  rot, clean, solve, fk, leg_pose, steps, foot, generate
+- [Simulation Blender/blender_walk/MATH_EXPLANATION.md](<Simulation Blender/blender_walk/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/blender_walk/README.md](<Simulation Blender/blender_walk/README.md>)  Documentation
+- [Simulation Blender/blender_walk/run.sh](<Simulation Blender/blender_walk/run.sh>)  Shell entry point
+- [Simulation Blender/blender_walk/test_walk.py](<Simulation Blender/blender_walk/test_walk.py>)
+- [Simulation Blender/CODE_WALKTHROUGH.md](<Simulation Blender/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation Blender/MATH_EXPLANATION.md](<Simulation Blender/MATH_EXPLANATION.md>)  Documentation
+- [Simulation Blender/P01_GitHub.mp4](<Simulation Blender/P01_GitHub.mp4>)  Mission film (MP4)
+- [Simulation Blender/mission.png](<Simulation Blender/mission.png>)  Image
+- [Simulation Blender/README.md](<Simulation Blender/README.md>)  Documentation

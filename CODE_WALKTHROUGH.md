@@ -12,7 +12,7 @@ The project defines the procedure below. It uses Python standard library for sup
 
 ~~~python
 def build():
-    meta = read("Blender/blender_film/evidence.json")
+    meta = read("Simulation Blender/blender_film/evidence.json")
     scans = meta["scans"]
     assert len(meta["events"])==44 and len(scans)==3
     chart("Robotics/returns.svg","LiDAR returns at the inspection stops","Velodyne   /   8 m range   /   common scale from 0 to 7,000 returns",
@@ -71,15 +71,15 @@ def prepare():
     build.mkdir(exist_ok=True)
     work = Path(tempfile.mkdtemp(dir=build))
     src = work / "src/scan_bim"
-    shutil.copytree(ROOT/"Simulation/hall",src)
-    for group in ("Scan-to-BIM","VLM","Evaluation","Blender","Simulation","Robotics"):
+    shutil.copytree(ROOT/"Simulation Rviz_Gazebo/hall",src)
+    for group in ("Scan-to-BIM","VLM","Evaluation","Simulation Blender","Simulation Rviz_Gazebo","Robotics"):
         for module in (ROOT/group).iterdir():
             if module.is_dir() and module.name not in ("scan_bim_bringup","hall","__pycache__"):
                 shutil.copytree(module,src/module.name)
     shutil.copytree(ROOT/"Robotics/scan_bim_bringup",work/"ros2_ws/src/scan_bim_bringup")
     ref = work/"industrial_environment/reference_ifc"
     ref.mkdir(parents=True)
-    shutil.copyfile(ROOT/"Simulation/hall_v07.ifc",ref/"hall_v07.ifc")
+    shutil.copyfile(ROOT/"Simulation Rviz_Gazebo/hall_v07.ifc",ref/"hall_v07.ifc")
     return work
 ~~~
 

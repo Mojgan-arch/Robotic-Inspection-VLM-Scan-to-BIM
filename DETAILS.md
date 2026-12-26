@@ -6,7 +6,7 @@
 
 | Stage | Evidence | What it establishes |
 |---|---|---|
-| Navigation | [Trajectory](Robotics/track.csv) and [event log](Blender/blender_film/evidence.json) | The edited route joins two sessions. The gap after A has no measured trajectory. |
+| Navigation | [Trajectory](Robotics/track.csv) and [event log](Simulation%20Blender/blender_film/evidence.json) | The edited route joins two sessions. The gap after A has no measured trajectory. |
 | Identity | [View A](VLM/view_A.png), [B](VLM/view_B.png) and [C](VLM/view_C.png) | A contributed pipe geometry. B and C agreed on the plate and met the separation checks. |
 | Reconstruction | [Fusion](VLM/pump_review/) and [registration](Scan-to-BIM/global_registration/) | D455 points support the solids. Wall controls place them in the hall. The displayed LiDAR arcs illustrate surrounding obstacles. |
 | Verification | [Reference comparison](Evaluation/bim_accuracy/) | The comparison checks corresponding solids, dimensions and internal connections after fitting. |

@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/f8f40363-5afa-487c-9b60-71650df8ead2
 |:---:|:---:|
 | [![Edited odometry in hall coordinates](Robotics/route.svg)](Robotics/route.svg) | [![Velodyne returns per stop](Robotics/returns.svg)](Robotics/returns.svg) |
 
-The path uses edited odometry and omits the gap between sessions. The chart counts recorded LiDAR returns within eight metres. The pump surfaces are fitted separately from D455 depth. [Inspect the navigation policy](Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/) · [Recovery logic](Robotics/scan_bim_bringup/mission01/inspection_resume/) · [Decision log](Blender/blender_film/evidence.json)
+The path uses edited odometry and omits the gap between sessions. The chart counts recorded LiDAR returns within eight metres. The pump surfaces are fitted separately from D455 depth. [Inspect the navigation policy](Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/) · [Recovery logic](Robotics/scan_bim_bringup/mission01/inspection_resume/) · [Decision log](Simulation%20Blender/blender_film/evidence.json)
 
 ## 2. VLM inspection
 
@@ -98,6 +98,6 @@ python charts.py
 
 The offline replay uses the [original capture archive](Robotics/onboard.zip) and its recorded inspection decision. It rebuilds and checks the IFC without a running simulator, model server or robot. Open the index.html printed after FINISHED. Each run has a separate folder under .work. The charts read the archived benchmark.
 
-[Simulation assets](Simulation/) · [Film production](Blender/) · [Code walkthrough](CODE_WALKTHROUGH.md) · [Mathematics](MATH_EXPLANATION.md)
+[Simulation assets](Simulation%20Rviz_Gazebo/) · [Film production](Simulation%20Blender/) · [Code walkthrough](CODE_WALKTHROUGH.md) · [Mathematics](MATH_EXPLANATION.md)
 
 [Read the measurement methods, results and limitations in DETAILS.md](DETAILS.md)

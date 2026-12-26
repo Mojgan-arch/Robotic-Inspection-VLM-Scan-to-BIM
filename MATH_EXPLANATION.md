@@ -17,3 +17,5 @@ sum(map(abs, [-2, 4])) / 2
 ~~~
 
 From the repository root, install [the offline dependencies](requirements.txt), then run `python replay.py` for the recorded IFC report or `python charts.py` for the archived charts. Historical stage commands use the original workspace layout. The replay recreates that layout under `.work`. Live simulation and film rendering are separate workflows.
+
+The [Blender replay evidence](Simulation%20Blender/blender_film/evidence.json) supplies scan counts. The [Gazebo hall reference](Simulation%20Rviz_Gazebo/hall_v07.ifc) supplies wall controls and evaluation geometry. The change in directory names leaves all units and error definitions unchanged.
