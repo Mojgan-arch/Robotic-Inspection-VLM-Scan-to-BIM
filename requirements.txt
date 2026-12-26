@@ -1,0 +1,4 @@
+numpy>=1.26,<3
+ifcopenshell==0.9.0.post1
+shapely>=2,<3
+PyYAML>=6,<7

@@ -1,0 +1,539 @@
+# Source and evidence index
+
+[Mission overview](README.md)
+
+## Offline replay and chart generation
+
+- [charts.py](<charts.py>)  read, chart, build
+- [CODE_WALKTHROUGH.md](<CODE_WALKTHROUGH.md>)  Documentation
+- [MATH_EXPLANATION.md](<MATH_EXPLANATION.md>)  Documentation
+- [README.md](<README.md>)  Documentation
+- [replay.py](<replay.py>)  prepare
+- [requirements.txt](<requirements.txt>)  
+## Go2 acquisition and recovery
+
+- [Robotics/CODE_WALKTHROUGH.md](<Robotics/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/MATH_EXPLANATION.md](<Robotics/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/onboard.zip](<Robotics/onboard.zip>)  Input archive
+- [Robotics/README.md](<Robotics/README.md>)  Documentation
+- [Robotics/returns.svg](<Robotics/returns.svg>)  Figure
+- [Robotics/robots/unitree_go2/check_overlap.py](<Robotics/robots/unitree_go2/check_overlap.py>)  voxels, main
+- [Robotics/robots/unitree_go2/CODE_WALKTHROUGH.md](<Robotics/robots/unitree_go2/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/robots/unitree_go2/MATH_EXPLANATION.md](<Robotics/robots/unitree_go2/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/robots/unitree_go2/README.md](<Robotics/robots/unitree_go2/README.md>)  Documentation
+- [Robotics/route.svg](<Robotics/route.svg>)  Figure
+- [Robotics/scan_bim_bringup/check_map.py](<Robotics/scan_bim_bringup/check_map.py>)  main
+- [Robotics/scan_bim_bringup/CMakeLists.txt](<Robotics/scan_bim_bringup/CMakeLists.txt>)  
+- [Robotics/scan_bim_bringup/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/explore.yaml](<Robotics/scan_bim_bringup/explore.yaml>)  
+- [Robotics/scan_bim_bringup/explore_go2.py](<Robotics/scan_bim_bringup/explore_go2.py>)  yaw, save, main
+- [Robotics/scan_bim_bringup/explore_grid.py](<Robotics/scan_bim_bringup/explore_grid.py>)  observed, plan
+- [Robotics/scan_bim_bringup/explore_nav.sh](<Robotics/scan_bim_bringup/explore_nav.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/frontier_check.py](<Robotics/scan_bim_bringup/frontier_check.py>)  window, preview, main
+- [Robotics/scan_bim_bringup/frontier_preview.py](<Robotics/scan_bim_bringup/frontier_preview.py>)  window, preview, main
+- [Robotics/scan_bim_bringup/launch/hall.launch.py](<Robotics/scan_bim_bringup/launch/hall.launch.py>)  generate_launch_description
+- [Robotics/scan_bim_bringup/launch/mapping.launch.py](<Robotics/scan_bim_bringup/launch/mapping.launch.py>)  generate_launch_description
+- [Robotics/scan_bim_bringup/mapping.rviz](<Robotics/scan_bim_bringup/mapping.rviz>)  
+- [Robotics/scan_bim_bringup/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/ascent.py](<Robotics/scan_bim_bringup/mission01/ascent.py>)  control, run
+- [Robotics/scan_bim_bringup/mission01/ascent.rviz](<Robotics/scan_bim_bringup/mission01/ascent.rviz>)  
+- [Robotics/scan_bim_bringup/mission01/ascent_hold.py](<Robotics/scan_bim_bringup/mission01/ascent_hold.py>)  control, Hold, run
+- [Robotics/scan_bim_bringup/mission01/bypass.py](<Robotics/scan_bim_bringup/mission01/bypass.py>)  local, rgb, PathBlocked, main, follow
+- [Robotics/scan_bim_bringup/mission01/bypass.rviz](<Robotics/scan_bim_bringup/mission01/bypass.rviz>)  
+- [Robotics/scan_bim_bringup/mission01/bypass.sh](<Robotics/scan_bim_bringup/mission01/bypass.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/capture_treads.py](<Robotics/scan_bim_bringup/mission01/capture_treads.py>)  report, replay, main
+- [Robotics/scan_bim_bringup/mission01/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/corridor_reentry/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/corridor_reentry/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/corridor_reentry/entry.py](<Robotics/scan_bim_bringup/mission01/corridor_reentry/entry.py>)  corridor, plan, free, isolated_rear, compact_pair, Hold, motion, execute
+- [Robotics/scan_bim_bringup/mission01/corridor_reentry/entry.sh](<Robotics/scan_bim_bringup/mission01/corridor_reentry/entry.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/corridor_reentry/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/corridor_reentry/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/corridor_reentry/README.md](<Robotics/scan_bim_bringup/mission01/corridor_reentry/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/corridor_reentry/run_entry.py](<Robotics/scan_bim_bringup/mission01/corridor_reentry/run_entry.py>)  Replan, local, rgb, PathBlocked, main, follow
+- [Robotics/scan_bim_bringup/mission01/corridor_reentry/test_entry.py](<Robotics/scan_bim_bringup/mission01/corridor_reentry/test_entry.py>)  Tests
+- [Robotics/scan_bim_bringup/mission01/drive.py](<Robotics/scan_bim_bringup/mission01/drive.py>)  main
+- [Robotics/scan_bim_bringup/mission01/flat_check.py](<Robotics/scan_bim_bringup/mission01/flat_check.py>)  launch, tilt_of, run
+- [Robotics/scan_bim_bringup/mission01/gait_v2.py](<Robotics/scan_bim_bringup/mission01/gait_v2.py>)  smooth, attitude, foothold, route_speed, Feedback
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/audit_capture.py](<Robotics/scan_bim_bringup/mission01/go2_inspection/audit_capture.py>)  replay, render
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/go2_inspection/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/go2_inspection/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/mission.sh](<Robotics/scan_bim_bringup/mission01/go2_inspection/mission.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/onboard.py](<Robotics/scan_bim_bringup/mission01/go2_inspection/onboard.py>)  evaluate, analyze
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/onboard_io.py](<Robotics/scan_bim_bringup/mission01/go2_inspection/onboard_io.py>)  bundle, locate, consensus
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/pack.py](<Robotics/scan_bim_bringup/mission01/go2_inspection/pack.py>)  build
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/README.md](<Robotics/scan_bim_bringup/mission01/go2_inspection/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/robust.py](<Robotics/scan_bim_bringup/mission01/go2_inspection/robust.py>)  measure, passed, summarize, ensemble
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/robust_validation/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/go2_inspection/robust_validation/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/robust_validation/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/go2_inspection/robust_validation/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/robust_validation/README.md](<Robotics/scan_bim_bringup/mission01/go2_inspection/robust_validation/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/test_onboard.py](<Robotics/scan_bim_bringup/mission01/go2_inspection/test_onboard.py>)  rows, Checks
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/test_robust.py](<Robotics/scan_bim_bringup/mission01/go2_inspection/test_robust.py>)  RobustTests
+- [Robotics/scan_bim_bringup/mission01/go2_inspection/validate_missions.py](<Robotics/scan_bim_bringup/mission01/go2_inspection/validate_missions.py>)  compare, main
+- [Robotics/scan_bim_bringup/mission01/guided_closed/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/guided_closed/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/guided_closed/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/guided_closed/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/guided_closed/README.md](<Robotics/scan_bim_bringup/mission01/guided_closed/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/guided_nav/choices.py](<Robotics/scan_bim_bringup/mission01/guided_nav/choices.py>)  wrap, beams, clearance, Guide, select, DecisionError, observe_decide
+- [Robotics/scan_bim_bringup/mission01/guided_nav/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/guided_nav/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/guided_nav/guided.sh](<Robotics/scan_bim_bringup/mission01/guided_nav/guided.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/guided_nav/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/guided_nav/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/guided_nav/memory.json](<Robotics/scan_bim_bringup/mission01/guided_nav/memory.json>)  Structured data
+- [Robotics/scan_bim_bringup/mission01/guided_nav/pack_guided.py](<Robotics/scan_bim_bringup/mission01/guided_nav/pack_guided.py>)  build
+- [Robotics/scan_bim_bringup/mission01/guided_nav/pilot.py](<Robotics/scan_bim_bringup/mission01/guided_nav/pilot.py>)  stationary, navigate
+- [Robotics/scan_bim_bringup/mission01/guided_nav/README.md](<Robotics/scan_bim_bringup/mission01/guided_nav/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/guided_nav/replay.py](<Robotics/scan_bim_bringup/mission01/guided_nav/replay.py>)  replay
+- [Robotics/scan_bim_bringup/mission01/guided_nav/retry_check.py](<Robotics/scan_bim_bringup/mission01/guided_nav/retry_check.py>)  check
+- [Robotics/scan_bim_bringup/mission01/guided_nav/test_choices.py](<Robotics/scan_bim_bringup/mission01/guided_nav/test_choices.py>)  Navigation
+- [Robotics/scan_bim_bringup/mission01/guided_recovery/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/guided_recovery/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/guided_recovery/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/guided_recovery/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/guided_recovery/README.md](<Robotics/scan_bim_bringup/mission01/guided_recovery/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspect_stop.py](<Robotics/scan_bim_bringup/mission01/inspect_stop.py>)  distances, reason, main
+- [Robotics/scan_bim_bringup/mission01/inspection_resume/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/inspection_resume/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_resume/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/inspection_resume/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_resume/README.md](<Robotics/scan_bim_bringup/mission01/inspection_resume/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_resume/recovery.py](<Robotics/scan_bim_bringup/mission01/inspection_resume/recovery.py>)  restore, load, base, anchor, stamps, stable, check_pose
+- [Robotics/scan_bim_bringup/mission01/inspection_resume/resume.py](<Robotics/scan_bim_bringup/mission01/inspection_resume/resume.py>)  stationary, navigate, startup, watchdog
+- [Robotics/scan_bim_bringup/mission01/inspection_resume/resume.sh](<Robotics/scan_bim_bringup/mission01/inspection_resume/resume.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/inspection_resume/resume_drive.py](<Robotics/scan_bim_bringup/mission01/inspection_resume/resume_drive.py>)  Replan, local, rgb, PathBlocked, main, follow
+- [Robotics/scan_bim_bringup/mission01/inspection_resume/test_recovery.py](<Robotics/scan_bim_bringup/mission01/inspection_resume/test_recovery.py>)  Recovery
+- [Robotics/scan_bim_bringup/mission01/inspection_resume/test_sequence.py](<Robotics/scan_bim_bringup/mission01/inspection_resume/test_sequence.py>)  run
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/assessment.py](<Robotics/scan_bim_bringup/mission01/inspection_v2/assessment.py>)  assess
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/choices.py](<Robotics/scan_bim_bringup/mission01/inspection_v2/choices.py>)  wrap, beams, clearance, Guide, select, DecisionError, observe_decide, low_texture
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/inspection_v2/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/guided.sh](<Robotics/scan_bim_bringup/mission01/inspection_v2/guided.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/inspection_v2/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/memory.json](<Robotics/scan_bim_bringup/mission01/inspection_v2/memory.json>)  Structured data
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/pack_guided.py](<Robotics/scan_bim_bringup/mission01/inspection_v2/pack_guided.py>)  build
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/pilot.py](<Robotics/scan_bim_bringup/mission01/inspection_v2/pilot.py>)  stationary, navigate, startup
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/README.md](<Robotics/scan_bim_bringup/mission01/inspection_v2/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/regression.py](<Robotics/scan_bim_bringup/mission01/inspection_v2/regression.py>)  replay
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/retry_check.py](<Robotics/scan_bim_bringup/mission01/inspection_v2/retry_check.py>)  check
+- [Robotics/scan_bim_bringup/mission01/inspection_v2/test_choices.py](<Robotics/scan_bim_bringup/mission01/inspection_v2/test_choices.py>)  Navigation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/assessment.py](<Robotics/scan_bim_bringup/mission01/inspection_v3/assessment.py>)  groups, assess, read_plate
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/bypass.py](<Robotics/scan_bim_bringup/mission01/inspection_v3/bypass.py>)  local, rgb, PathBlocked, main, follow
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/inspection_v3/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/guided.sh](<Robotics/scan_bim_bringup/mission01/inspection_v3/guided.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/inspection_v3/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/memory.json](<Robotics/scan_bim_bringup/mission01/inspection_v3/memory.json>)  Structured data
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/navigation/choices.py](<Robotics/scan_bim_bringup/mission01/inspection_v3/navigation/choices.py>)  wrap, beams, clearance, Guide, select, DecisionError, observe_decide, low_texture
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/navigation/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/inspection_v3/navigation/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/navigation/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/inspection_v3/navigation/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/navigation/README.md](<Robotics/scan_bim_bringup/mission01/inspection_v3/navigation/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/pack_guided.py](<Robotics/scan_bim_bringup/mission01/inspection_v3/pack_guided.py>)  build
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/pilot.py](<Robotics/scan_bim_bringup/mission01/inspection_v3/pilot.py>)  stationary, navigate, startup, watchdog
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/README.md](<Robotics/scan_bim_bringup/mission01/inspection_v3/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/regression.py](<Robotics/scan_bim_bringup/mission01/inspection_v3/regression.py>)  replay
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/retry_check.py](<Robotics/scan_bim_bringup/mission01/inspection_v3/retry_check.py>)  check
+- [Robotics/scan_bim_bringup/mission01/inspection_v3/test_choices.py](<Robotics/scan_bim_bringup/mission01/inspection_v3/test_choices.py>)  Navigation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/assessment.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/assessment.py>)  groups, assess, read_plate
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/automated.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/automated.py>)  api, infer, validate, main
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/bypass.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/bypass.py>)  local, rgb, PathBlocked, main, follow
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/bypass.rviz](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/bypass.rviz>)  
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/fusion.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/fusion.py>)  load, align, split, vote, pool, overlap, write_cloud, run
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/guided.sdf](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/guided.sdf>)  
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/guided.sh](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/guided.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/inspect_stop.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/inspect_stop.py>)  distances, reason, main
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/memory.json](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/memory.json>)  Structured data
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/choices.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/choices.py>)  wrap, beams, clearance, Guide, select, DecisionError, observe_decide, low_texture
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/README.md](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/navigation/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/onboard.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/onboard.py>)  evaluate, analyze
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/onboard_io.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/onboard_io.py>)  bundle, locate, consensus
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/pilot.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/pilot.py>)  stationary, navigate, startup, watchdog
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/plates.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/plates.py>)  png, rectangles, fixture, build
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/reader.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/reader.py>)  read, serve
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/README.md](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/retry_check.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/retry_check.py>)  check
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/review.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/review.py>)  project, process, run
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/robust.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/robust.py>)  measure, passed, summarize, ensemble
+- [Robotics/scan_bim_bringup/mission01/inspection_v3_1/route.py](<Robotics/scan_bim_bringup/mission01/inspection_v3_1/route.py>)  angle, steer, projected
+- [Robotics/scan_bim_bringup/mission01/local_relocalization/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/local_relocalization/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/local_relocalization/compare.py](<Robotics/scan_bim_bringup/mission01/local_relocalization/compare.py>)  index, make, fit, calc
+- [Robotics/scan_bim_bringup/mission01/local_relocalization/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/local_relocalization/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/local_relocalization/probe.py](<Robotics/scan_bim_bringup/mission01/local_relocalization/probe.py>)  reference, world, match, main
+- [Robotics/scan_bim_bringup/mission01/local_relocalization/probe.sh](<Robotics/scan_bim_bringup/mission01/local_relocalization/probe.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/local_relocalization/README.md](<Robotics/scan_bim_bringup/mission01/local_relocalization/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/observe.py](<Robotics/scan_bim_bringup/mission01/observe.py>)  pose, main
+- [Robotics/scan_bim_bringup/mission01/overlay_v2.py](<Robotics/scan_bim_bringup/mission01/overlay_v2.py>)  build, wrapper, validate, launch
+- [Robotics/scan_bim_bringup/mission01/prepare.py](<Robotics/scan_bim_bringup/mission01/prepare.py>)  configure
+- [Robotics/scan_bim_bringup/mission01/README.md](<Robotics/scan_bim_bringup/mission01/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/riser_profile.py](<Robotics/scan_bim_bringup/mission01/riser_profile.py>)  faces, spacing
+- [Robotics/scan_bim_bringup/mission01/route.py](<Robotics/scan_bim_bringup/mission01/route.py>)  angle, steer, projected
+- [Robotics/scan_bim_bringup/mission01/run.sh](<Robotics/scan_bim_bringup/mission01/run.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/stair_sync.py](<Robotics/scan_bim_bringup/mission01/stair_sync.py>)  register, offsets, pair_scan, matches, rejection, main, advance, timing_issue, align
+- [Robotics/scan_bim_bringup/mission01/stair_walk.py](<Robotics/scan_bim_bringup/mission01/stair_walk.py>)  register, offsets, matches, main
+- [Robotics/scan_bim_bringup/mission01/step_profile.py](<Robotics/scan_bim_bringup/mission01/step_profile.py>)  profile, main
+- [Robotics/scan_bim_bringup/mission01/terrain.sh](<Robotics/scan_bim_bringup/mission01/terrain.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/terrain_overlay.py](<Robotics/scan_bim_bringup/mission01/terrain_overlay.py>)  patch, prepare
+- [Robotics/scan_bim_bringup/mission01/test_bypass.py](<Robotics/scan_bim_bringup/mission01/test_bypass.py>)  Bypass
+- [Robotics/scan_bim_bringup/mission01/test_mission.py](<Robotics/scan_bim_bringup/mission01/test_mission.py>)  MissionTests
+- [Robotics/scan_bim_bringup/mission01/test_sync.py](<Robotics/scan_bim_bringup/mission01/test_sync.py>)  SyncTests
+- [Robotics/scan_bim_bringup/mission01/test_terrain.py](<Robotics/scan_bim_bringup/mission01/test_terrain.py>)  TerrainTests
+- [Robotics/scan_bim_bringup/mission01/test_v2.py](<Robotics/scan_bim_bringup/mission01/test_v2.py>)  TestV2
+- [Robotics/scan_bim_bringup/mission01/tread_check.py](<Robotics/scan_bim_bringup/mission01/tread_check.py>)  levels, candidate, transform, main
+- [Robotics/scan_bim_bringup/mission01/v2.sh](<Robotics/scan_bim_bringup/mission01/v2.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/visual_nav/CODE_WALKTHROUGH.md](<Robotics/scan_bim_bringup/mission01/visual_nav/CODE_WALKTHROUGH.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/visual_nav/guard.py](<Robotics/scan_bim_bringup/mission01/visual_nav/guard.py>)  wrap, scan_state, options, command, accept
+- [Robotics/scan_bim_bringup/mission01/visual_nav/lab.py](<Robotics/scan_bim_bringup/mission01/visual_nav/lab.py>)  png, launch_check, main
+- [Robotics/scan_bim_bringup/mission01/visual_nav/lab.sh](<Robotics/scan_bim_bringup/mission01/visual_nav/lab.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/mission01/visual_nav/laptop.py](<Robotics/scan_bim_bringup/mission01/visual_nav/laptop.py>)  replay, remote, main
+- [Robotics/scan_bim_bringup/mission01/visual_nav/laser_check.py](<Robotics/scan_bim_bringup/mission01/visual_nav/laser_check.py>)  LaserFault, describe, main, restrict
+- [Robotics/scan_bim_bringup/mission01/visual_nav/local_nav.py](<Robotics/scan_bim_bringup/mission01/visual_nav/local_nav.py>)  api, exchange, main
+- [Robotics/scan_bim_bringup/mission01/visual_nav/MATH_EXPLANATION.md](<Robotics/scan_bim_bringup/mission01/visual_nav/MATH_EXPLANATION.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/visual_nav/nav_hold.py](<Robotics/scan_bim_bringup/mission01/visual_nav/nav_hold.py>)  rear_single, settled, recheck
+- [Robotics/scan_bim_bringup/mission01/visual_nav/nav_motion.py](<Robotics/scan_bim_bringup/mission01/visual_nav/nav_motion.py>)  sample, check_delta, turn_limit
+- [Robotics/scan_bim_bringup/mission01/visual_nav/nav_sync.py](<Robotics/scan_bim_bringup/mission01/visual_nav/nav_sync.py>)  Skew, synchronized
+- [Robotics/scan_bim_bringup/mission01/visual_nav/policy.py](<Robotics/scan_bim_bringup/mission01/visual_nav/policy.py>)  validate, propose
+- [Robotics/scan_bim_bringup/mission01/visual_nav/README.md](<Robotics/scan_bim_bringup/mission01/visual_nav/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/mission01/visual_nav/test_hold.py](<Robotics/scan_bim_bringup/mission01/visual_nav/test_hold.py>)  HoldTest
+- [Robotics/scan_bim_bringup/mission01/visual_nav/test_laser.py](<Robotics/scan_bim_bringup/mission01/visual_nav/test_laser.py>)  LaserTest
+- [Robotics/scan_bim_bringup/mission01/visual_nav/test_local_nav.py](<Robotics/scan_bim_bringup/mission01/visual_nav/test_local_nav.py>)  Bridge
+- [Robotics/scan_bim_bringup/mission01/visual_nav/test_motion.py](<Robotics/scan_bim_bringup/mission01/visual_nav/test_motion.py>)  MotionTest
+- [Robotics/scan_bim_bringup/mission01/visual_nav/test_navigation.py](<Robotics/scan_bim_bringup/mission01/visual_nav/test_navigation.py>)  TestNavigation
+- [Robotics/scan_bim_bringup/mission01/visual_nav/test_reply.py](<Robotics/scan_bim_bringup/mission01/visual_nav/test_reply.py>)  ReplyTest
+- [Robotics/scan_bim_bringup/mission01/visual_nav/test_sync.py](<Robotics/scan_bim_bringup/mission01/visual_nav/test_sync.py>)  TestTiming
+- [Robotics/scan_bim_bringup/mission01/walk_v2.py](<Robotics/scan_bim_bringup/mission01/walk_v2.py>)  main
+- [Robotics/scan_bim_bringup/package.xml](<Robotics/scan_bim_bringup/package.xml>)  
+- [Robotics/scan_bim_bringup/prepare_go2.py](<Robotics/scan_bim_bringup/prepare_go2.py>)  adapt
+- [Robotics/scan_bim_bringup/README.md](<Robotics/scan_bim_bringup/README.md>)  Documentation
+- [Robotics/scan_bim_bringup/scan_mapping.launch.py](<Robotics/scan_bim_bringup/scan_mapping.launch.py>)  generate_launch_description
+- [Robotics/scan_bim_bringup/scan_nav.sh](<Robotics/scan_bim_bringup/scan_nav.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/scan_nav.yaml](<Robotics/scan_bim_bringup/scan_nav.yaml>)  
+- [Robotics/scan_bim_bringup/scan_odom.py](<Robotics/scan_bim_bringup/scan_odom.py>)  rot, yaw, project, match, main
+- [Robotics/scan_bim_bringup/scan_trial.py](<Robotics/scan_bim_bringup/scan_trial.py>)  yaw, save, main
+- [Robotics/scan_bim_bringup/start_hall_slam.sh](<Robotics/scan_bim_bringup/start_hall_slam.sh>)  Shell entry point
+- [Robotics/scan_bim_bringup/test_explore_grid.py](<Robotics/scan_bim_bringup/test_explore_grid.py>)  TestExplorer
+- [Robotics/scan_bim_bringup/test_scan_odom.py](<Robotics/scan_bim_bringup/test_scan_odom.py>)  TestRegistration
+- [Robotics/scan_bim_bringup/trial_go2.py](<Robotics/scan_bim_bringup/trial_go2.py>)  yaw, save, main
+- [Robotics/track.csv](<Robotics/track.csv>)  Tabular observations or parameters
+## Visual decisions and component evidence
+
+- [VLM/ablation/CODE_WALKTHROUGH.md](<VLM/ablation/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/ablation/experiment.py](<VLM/ablation/experiment.py>)  payload, run
+- [VLM/ablation/MATH_EXPLANATION.md](<VLM/ablation/MATH_EXPLANATION.md>)  Documentation
+- [VLM/ablation/projection.py](<VLM/ablation/projection.py>)  run
+- [VLM/ablation/readiness.py](<VLM/ablation/readiness.py>)  assess, run
+- [VLM/ablation/README.md](<VLM/ablation/README.md>)  Documentation
+- [VLM/ablation/report.py](<VLM/ablation/report.py>)  gate_replay, secondary, build
+- [VLM/ablation/rubric.json](<VLM/ablation/rubric.json>)  Structured data
+- [VLM/ablation/score.py](<VLM/ablation/score.py>)  read, paired, screens, compare_views, score
+- [VLM/ablation/test_study.py](<VLM/ablation/test_study.py>)  TestStudy
+- [VLM/active_perception/acquire.py](<VLM/active_perception/acquire.py>)  isolate, search, main
+- [VLM/active_perception/benchmark.py](<VLM/active_perception/benchmark.py>)  benchmark
+- [VLM/active_perception/capture.py](<VLM/active_perception/capture.py>)  main
+- [VLM/active_perception/CODE_WALKTHROUGH.md](<VLM/active_perception/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/active_perception/finalize.py](<VLM/active_perception/finalize.py>)  linked, main
+- [VLM/active_perception/lab.sh](<VLM/active_perception/lab.sh>)  Shell entry point
+- [VLM/active_perception/MATH_EXPLANATION.md](<VLM/active_perception/MATH_EXPLANATION.md>)  Documentation
+- [VLM/active_perception/package_lab.py](<VLM/active_perception/package_lab.py>)  package
+- [VLM/active_perception/plates.py](<VLM/active_perception/plates.py>)  png, rectangles, fixture, build
+- [VLM/active_perception/reader.py](<VLM/active_perception/reader.py>)  read, serve
+- [VLM/active_perception/README.md](<VLM/active_perception/README.md>)  Documentation
+- [VLM/active_perception/recorded_session/CODE_WALKTHROUGH.md](<VLM/active_perception/recorded_session/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/active_perception/recorded_session/MATH_EXPLANATION.md](<VLM/active_perception/recorded_session/MATH_EXPLANATION.md>)  Documentation
+- [VLM/active_perception/recorded_session/README.md](<VLM/active_perception/recorded_session/README.md>)  Documentation
+- [VLM/active_perception/session_review.py](<VLM/active_perception/session_review.py>)  pairs, assess, render
+- [VLM/active_perception/test_active.py](<VLM/active_perception/test_active.py>)  Acquisition, Approval
+- [VLM/active_perception/test_session.py](<VLM/active_perception/test_session.py>)  Consensus
+- [VLM/CODE_WALKTHROUGH.md](<VLM/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/component_grounding/closeup.py](<VLM/component_grounding/closeup.py>)  zoom, collect
+- [VLM/component_grounding/CODE_WALKTHROUGH.md](<VLM/component_grounding/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/component_grounding/MATH_EXPLANATION.md](<VLM/component_grounding/MATH_EXPLANATION.md>)  Documentation
+- [VLM/component_grounding/probe.py](<VLM/component_grounding/probe.py>)  crops, infer, collect
+- [VLM/component_grounding/README.md](<VLM/component_grounding/README.md>)  Documentation
+- [VLM/component_grounding/relations.py](<VLM/component_grounding/relations.py>)  regions, predict, collect
+- [VLM/component_grounding/test_release.py](<VLM/component_grounding/test_release.py>)  ReleaseTests
+- [VLM/component_grounding/topology.py](<VLM/component_grounding/topology.py>)  roles, qualify
+- [VLM/component_grounding/verify_parts.py](<VLM/component_grounding/verify_parts.py>)  release, evaluate, render
+- [VLM/final_validation/CODE_WALKTHROUGH.md](<VLM/final_validation/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/final_validation/labels.template.json](<VLM/final_validation/labels.template.json>)  Structured data
+- [VLM/final_validation/MATH_EXPLANATION.md](<VLM/final_validation/MATH_EXPLANATION.md>)  Documentation
+- [VLM/final_validation/mission.py](<VLM/final_validation/mission.py>)  read, sources, fingerprint, overlaps, measure, process, main, publish
+- [VLM/final_validation/protocol.json](<VLM/final_validation/protocol.json>)  Structured data
+- [VLM/final_validation/README.md](<VLM/final_validation/README.md>)  Documentation
+- [VLM/final_validation/score_holdout.py](<VLM/final_validation/score_holdout.py>)  score, main
+- [VLM/final_validation/test_protocol.py](<VLM/final_validation/test_protocol.py>)  sample, Tests
+- [VLM/inspection/CODE_WALKTHROUGH.md](<VLM/inspection/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/inspection/inspect_plan.py](<VLM/inspection/inspect_plan.py>)  evidence, unit, visibility, rank, select, completion, run
+- [VLM/inspection/MATH_EXPLANATION.md](<VLM/inspection/MATH_EXPLANATION.md>)  Documentation
+- [VLM/inspection/README.md](<VLM/inspection/README.md>)  Documentation
+- [VLM/inspection/report.py](<VLM/inspection/report.py>)  fixed_height, render
+- [VLM/inspection/test_inspection.py](<VLM/inspection/test_inspection.py>)  Inspection
+- [VLM/inspection/viewer.html](<VLM/inspection/viewer.html>)  
+- [VLM/inspection.json](<VLM/inspection.json>)  Structured data
+- [VLM/inspection_report/CODE_WALKTHROUGH.md](<VLM/inspection_report/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/inspection_report/inspection_report.py](<VLM/inspection_report/inspection_report.py>)  inputs, adjudicate, generate, run, render
+- [VLM/inspection_report/MATH_EXPLANATION.md](<VLM/inspection_report/MATH_EXPLANATION.md>)  Documentation
+- [VLM/inspection_report/README.md](<VLM/inspection_report/README.md>)  Documentation
+- [VLM/inspection_report/test_report.py](<VLM/inspection_report/test_report.py>)  Decision
+- [VLM/integrated_vlm/CODE_WALKTHROUGH.md](<VLM/integrated_vlm/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/integrated_vlm/MATH_EXPLANATION.md](<VLM/integrated_vlm/MATH_EXPLANATION.md>)  Documentation
+- [VLM/integrated_vlm/pipeline.py](<VLM/integrated_vlm/pipeline.py>)  sha, save, Model, capture, process, main
+- [VLM/integrated_vlm/publish.py](<VLM/integrated_vlm/publish.py>)  detect, reconcile, next_view, audit, render, finish
+- [VLM/integrated_vlm/README.md](<VLM/integrated_vlm/README.md>)  Documentation
+- [VLM/integrated_vlm/test_pipeline.py](<VLM/integrated_vlm/test_pipeline.py>)  TestInspection
+- [VLM/MATH_EXPLANATION.md](<VLM/MATH_EXPLANATION.md>)  Documentation
+- [VLM/mission_decision/CODE_WALKTHROUGH.md](<VLM/mission_decision/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/mission_decision/decide.py](<VLM/mission_decision/decide.py>)  fuse, resolve, generate, run, render
+- [VLM/mission_decision/MATH_EXPLANATION.md](<VLM/mission_decision/MATH_EXPLANATION.md>)  Documentation
+- [VLM/mission_decision/README.md](<VLM/mission_decision/README.md>)  Documentation
+- [VLM/mission_decision/test_decide.py](<VLM/mission_decision/test_decide.py>)  TestDecision
+- [VLM/multi_scenario/CODE_WALKTHROUGH.md](<VLM/multi_scenario/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/multi_scenario/collect.py](<VLM/multi_scenario/collect.py>)  inputs, collect
+- [VLM/multi_scenario/MATH_EXPLANATION.md](<VLM/multi_scenario/MATH_EXPLANATION.md>)  Documentation
+- [VLM/multi_scenario/README.md](<VLM/multi_scenario/README.md>)  Documentation
+- [VLM/multi_scenario/score.py](<VLM/multi_scenario/score.py>)  decide, score, render
+- [VLM/multi_scenario/test_policy.py](<VLM/multi_scenario/test_policy.py>)  PolicyTests
+- [VLM/pump_review/automated.py](<VLM/pump_review/automated.py>)  api, infer, validate, main
+- [VLM/pump_review/automated_vlm/CODE_WALKTHROUGH.md](<VLM/pump_review/automated_vlm/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/pump_review/automated_vlm/MATH_EXPLANATION.md](<VLM/pump_review/automated_vlm/MATH_EXPLANATION.md>)  Documentation
+- [VLM/pump_review/automated_vlm/README.md](<VLM/pump_review/automated_vlm/README.md>)  Documentation
+- [VLM/pump_review/CODE_WALKTHROUGH.md](<VLM/pump_review/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/pump_review/fusion.py](<VLM/pump_review/fusion.py>)  load, align, split, vote, pool, overlap, write_cloud, run
+- [VLM/pump_review/geometry.html](<VLM/pump_review/geometry.html>)  
+- [VLM/pump_review/MATH_EXPLANATION.md](<VLM/pump_review/MATH_EXPLANATION.md>)  Documentation
+- [VLM/pump_review/multi_view_fusion/CODE_WALKTHROUGH.md](<VLM/pump_review/multi_view_fusion/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/pump_review/multi_view_fusion/MATH_EXPLANATION.md](<VLM/pump_review/multi_view_fusion/MATH_EXPLANATION.md>)  Documentation
+- [VLM/pump_review/multi_view_fusion/README.md](<VLM/pump_review/multi_view_fusion/README.md>)  Documentation
+- [VLM/pump_review/parametric.py](<VLM/pump_review/parametric.py>)  circle, bounds, fit, distance, evaluate, run
+- [VLM/pump_review/parametric_geometry/CODE_WALKTHROUGH.md](<VLM/pump_review/parametric_geometry/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/pump_review/parametric_geometry/MATH_EXPLANATION.md](<VLM/pump_review/parametric_geometry/MATH_EXPLANATION.md>)  Documentation
+- [VLM/pump_review/parametric_geometry/README.md](<VLM/pump_review/parametric_geometry/README.md>)  Documentation
+- [VLM/pump_review/README.md](<VLM/pump_review/README.md>)  Documentation
+- [VLM/pump_review/render_local.py](<VLM/pump_review/render_local.py>)  report
+- [VLM/pump_review/review.py](<VLM/pump_review/review.py>)  project, process, run
+- [VLM/pump_review/solids.py](<VLM/pump_review/solids.py>)  mesh, export
+- [VLM/pump_review/test_fusion.py](<VLM/pump_review/test_fusion.py>)  FusionTests
+- [VLM/pump_review/test_geometry.py](<VLM/pump_review/test_geometry.py>)  Tests
+- [VLM/pump_review/test_local.py](<VLM/pump_review/test_local.py>)  LocalTests
+- [VLM/pump_review/viewer.py](<VLM/pump_review/viewer.py>)  render
+- [VLM/README.md](<VLM/README.md>)  Documentation
+- [VLM/reliability/CODE_WALKTHROUGH.md](<VLM/reliability/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/reliability/evaluate.py](<VLM/reliability/evaluate.py>)  trials, expected, measure, run
+- [VLM/reliability/MATH_EXPLANATION.md](<VLM/reliability/MATH_EXPLANATION.md>)  Documentation
+- [VLM/reliability/policy.py](<VLM/reliability/policy.py>)  outcome, summarize, decide, ratio, metrics
+- [VLM/reliability/README.md](<VLM/reliability/README.md>)  Documentation
+- [VLM/reliability/report.py](<VLM/reliability/report.py>)  render
+- [VLM/reliability/sample.py](<VLM/reliability/sample.py>)  load, collect
+- [VLM/reliability/stress.py](<VLM/reliability/stress.py>)  stress
+- [VLM/reliability/test_policy.py](<VLM/reliability/test_policy.py>)  sample, Reliability
+- [VLM/robust_identity/CODE_WALKTHROUGH.md](<VLM/robust_identity/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/robust_identity/collect_blind.py](<VLM/robust_identity/collect_blind.py>)  contrast, request, measure, run
+- [VLM/robust_identity/MATH_EXPLANATION.md](<VLM/robust_identity/MATH_EXPLANATION.md>)  Documentation
+- [VLM/robust_identity/policy_gate.py](<VLM/robust_identity/policy_gate.py>)  canonical, vote, decide
+- [VLM/robust_identity/README.md](<VLM/robust_identity/README.md>)  Documentation
+- [VLM/robust_identity/repeat.py](<VLM/robust_identity/repeat.py>)  repeat
+- [VLM/robust_identity/resolve.py](<VLM/robust_identity/resolve.py>)  check_record, combined, evaluate, write_report
+- [VLM/robust_identity/strokes.py](<VLM/robust_identity/strokes.py>)  mask, scores, verify
+- [VLM/robust_identity/validate.py](<VLM/robust_identity/validate.py>)  audit
+- [VLM/spatial_id/CODE_WALKTHROUGH.md](<VLM/spatial_id/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/spatial_id/identify.py](<VLM/spatial_id/identify.py>)  observe, rank, surface, compare, main
+- [VLM/spatial_id/MATH_EXPLANATION.md](<VLM/spatial_id/MATH_EXPLANATION.md>)  Documentation
+- [VLM/spatial_id/README.md](<VLM/spatial_id/README.md>)  Documentation
+- [VLM/spatial_id/report.py](<VLM/spatial_id/report.py>)  report
+- [VLM/spatial_id/test_spatial.py](<VLM/spatial_id/test_spatial.py>)  Spatial
+- [VLM/spatial_memory/CODE_WALKTHROUGH.md](<VLM/spatial_memory/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/spatial_memory/MATH_EXPLANATION.md](<VLM/spatial_memory/MATH_EXPLANATION.md>)  Documentation
+- [VLM/spatial_memory/memory.py](<VLM/spatial_memory/memory.py>)  cell, visits, landmark, clusters, recall, build, snapshot, context, report
+- [VLM/spatial_memory/README.md](<VLM/spatial_memory/README.md>)  Documentation
+- [VLM/spatial_memory/replay.py](<VLM/spatial_memory/replay.py>)  decide
+- [VLM/spatial_memory/test_memory.py](<VLM/spatial_memory/test_memory.py>)  MemoryTest
+- [VLM/spatial_memory/viewer.html](<VLM/spatial_memory/viewer.html>)  
+- [VLM/task_planning/CODE_WALKTHROUGH.md](<VLM/task_planning/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/task_planning/hierarchy.py](<VLM/task_planning/hierarchy.py>)  hierarchy, build
+- [VLM/task_planning/MATH_EXPLANATION.md](<VLM/task_planning/MATH_EXPLANATION.md>)  Documentation
+- [VLM/task_planning/planner.py](<VLM/task_planning/planner.py>)  branch, choose, plan, run
+- [VLM/task_planning/README.md](<VLM/task_planning/README.md>)  Documentation
+- [VLM/task_planning/template.html](<VLM/task_planning/template.html>)  
+- [VLM/task_planning/test_planner.py](<VLM/task_planning/test_planner.py>)  mock, Planning
+- [VLM/verification/CODE_WALKTHROUGH.md](<VLM/verification/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/verification/MATH_EXPLANATION.md](<VLM/verification/MATH_EXPLANATION.md>)  Documentation
+- [VLM/verification/README.md](<VLM/verification/README.md>)  Documentation
+- [VLM/verification/regions.json](<VLM/verification/regions.json>)  Structured data
+- [VLM/verification/test_verify.py](<VLM/verification/test_verify.py>)  Verification
+- [VLM/verification/verify.py](<VLM/verification/verify.py>)  digest, support, audit, decide, main, render
+- [VLM/view_A.png](<VLM/view_A.png>)  Image
+- [VLM/view_B.png](<VLM/view_B.png>)  Image
+- [VLM/view_C.png](<VLM/view_C.png>)  Image
+- [VLM/visual_reasoning/CODE_WALKTHROUGH.md](<VLM/visual_reasoning/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/visual_reasoning/MATH_EXPLANATION.md](<VLM/visual_reasoning/MATH_EXPLANATION.md>)  Documentation
+- [VLM/visual_reasoning/README.md](<VLM/visual_reasoning/README.md>)  Documentation
+- [VLM/visual_reasoning/reason.py](<VLM/visual_reasoning/reason.py>)  observe, run
+- [VLM/visual_reasoning/review.py](<VLM/visual_reasoning/review.py>)  project, audit, build, render
+- [VLM/visual_reasoning/template.html](<VLM/visual_reasoning/template.html>)  
+- [VLM/visual_reasoning/test_reason.py](<VLM/visual_reasoning/test_reason.py>)  TestReasoning
+- [VLM/vlm_validation/CODE_WALKTHROUGH.md](<VLM/vlm_validation/CODE_WALKTHROUGH.md>)  Documentation
+- [VLM/vlm_validation/MATH_EXPLANATION.md](<VLM/vlm_validation/MATH_EXPLANATION.md>)  Documentation
+- [VLM/vlm_validation/README.md](<VLM/vlm_validation/README.md>)  Documentation
+- [VLM/vlm_validation/validate.py](<VLM/vlm_validation/validate.py>)  verdict, run
+- [VLM/votes.svg](<VLM/votes.svg>)  Figure
+## Pump reconstruction and registration
+
+- [Scan-to-BIM/CODE_WALKTHROUGH.md](<Scan-to-BIM/CODE_WALKTHROUGH.md>)  Documentation
+- [Scan-to-BIM/geometry_refinement/audit.py](<Scan-to-BIM/geometry_refinement/audit.py>)  audit
+- [Scan-to-BIM/geometry_refinement/CODE_WALKTHROUGH.md](<Scan-to-BIM/geometry_refinement/CODE_WALKTHROUGH.md>)  Documentation
+- [Scan-to-BIM/geometry_refinement/MATH_EXPLANATION.md](<Scan-to-BIM/geometry_refinement/MATH_EXPLANATION.md>)  Documentation
+- [Scan-to-BIM/geometry_refinement/README.md](<Scan-to-BIM/geometry_refinement/README.md>)  Documentation
+- [Scan-to-BIM/geometry_refinement/refine.py](<Scan-to-BIM/geometry_refinement/refine.py>)  height, tangent, refine, write, run
+- [Scan-to-BIM/geometry_refinement/test_refine.py](<Scan-to-BIM/geometry_refinement/test_refine.py>)  Geometry
+- [Scan-to-BIM/global_registration/CODE_WALKTHROUGH.md](<Scan-to-BIM/global_registration/CODE_WALKTHROUGH.md>)  Documentation
+- [Scan-to-BIM/global_registration/MATH_EXPLANATION.md](<Scan-to-BIM/global_registration/MATH_EXPLANATION.md>)  Documentation
+- [Scan-to-BIM/global_registration/plan.py](<Scan-to-BIM/global_registration/plan.py>)  draw
+- [Scan-to-BIM/global_registration/README.md](<Scan-to-BIM/global_registration/README.md>)  Documentation
+- [Scan-to-BIM/global_registration/register.py](<Scan-to-BIM/global_registration/register.py>)  world, local_lidar, bounds, planes, rotation, solve, run
+- [Scan-to-BIM/global_registration/test_register.py](<Scan-to-BIM/global_registration/test_register.py>)  Registration
+- [Scan-to-BIM/integrated_bim/CODE_WALKTHROUGH.md](<Scan-to-BIM/integrated_bim/CODE_WALKTHROUGH.md>)  Documentation
+- [Scan-to-BIM/integrated_bim/deliver.py](<Scan-to-BIM/integrated_bim/deliver.py>)  package
+- [Scan-to-BIM/integrated_bim/MATH_EXPLANATION.md](<Scan-to-BIM/integrated_bim/MATH_EXPLANATION.md>)  Documentation
+- [Scan-to-BIM/integrated_bim/README.md](<Scan-to-BIM/integrated_bim/README.md>)  Documentation
+- [Scan-to-BIM/integrated_bim/run.py](<Scan-to-BIM/integrated_bim/run.py>)  save, gate, vision, build, main
+- [Scan-to-BIM/integrated_bim/score.py](<Scan-to-BIM/integrated_bim/score.py>)  score
+- [Scan-to-BIM/integrated_bim/test_run.py](<Scan-to-BIM/integrated_bim/test_run.py>)  Tests
+- [Scan-to-BIM/MATH_EXPLANATION.md](<Scan-to-BIM/MATH_EXPLANATION.md>)  Documentation
+- [Scan-to-BIM/P01.ifc](<Scan-to-BIM/P01.ifc>)  IFC model
+- [Scan-to-BIM/pipe_reconstruction/CODE_WALKTHROUGH.md](<Scan-to-BIM/pipe_reconstruction/CODE_WALKTHROUGH.md>)  Documentation
+- [Scan-to-BIM/pipe_reconstruction/MATH_EXPLANATION.md](<Scan-to-BIM/pipe_reconstruction/MATH_EXPLANATION.md>)  Documentation
+- [Scan-to-BIM/pipe_reconstruction/pipes.py](<Scan-to-BIM/pipe_reconstruction/pipes.py>)  cloud, fit, frame, write, verify, run
+- [Scan-to-BIM/pipe_reconstruction/preview.py](<Scan-to-BIM/pipe_reconstruction/preview.py>)  draw
+- [Scan-to-BIM/pipe_reconstruction/README.md](<Scan-to-BIM/pipe_reconstruction/README.md>)  Documentation
+- [Scan-to-BIM/pipe_reconstruction/test_pipes.py](<Scan-to-BIM/pipe_reconstruction/test_pipes.py>)  Tests
+- [Scan-to-BIM/plan.svg](<Scan-to-BIM/plan.svg>)  Figure
+- [Scan-to-BIM/README.md](<Scan-to-BIM/README.md>)  Documentation
+- [Scan-to-BIM/scan_to_bim/CODE_WALKTHROUGH.md](<Scan-to-BIM/scan_to_bim/CODE_WALKTHROUGH.md>)  Documentation
+- [Scan-to-BIM/scan_to_bim/export.py](<Scan-to-BIM/scan_to_bim/export.py>)  reconstruct, build, verify
+- [Scan-to-BIM/scan_to_bim/MATH_EXPLANATION.md](<Scan-to-BIM/scan_to_bim/MATH_EXPLANATION.md>)  Documentation
+- [Scan-to-BIM/scan_to_bim/README.md](<Scan-to-BIM/scan_to_bim/README.md>)  Documentation
+- [Scan-to-BIM/sections.svg](<Scan-to-BIM/sections.svg>)  Figure
+## Geometry, ablation and reliability
+
+- [Evaluation/bim_accuracy/CODE_WALKTHROUGH.md](<Evaluation/bim_accuracy/CODE_WALKTHROUGH.md>)  Documentation
+- [Evaluation/bim_accuracy/evaluate.py](<Evaluation/bim_accuracy/evaluate.py>)  extract, measure, graph, error_mm, compare, save
+- [Evaluation/bim_accuracy/MATH_EXPLANATION.md](<Evaluation/bim_accuracy/MATH_EXPLANATION.md>)  Documentation
+- [Evaluation/bim_accuracy/README.md](<Evaluation/bim_accuracy/README.md>)  Documentation
+- [Evaluation/bim_accuracy/report.py](<Evaluation/bim_accuracy/report.py>)  render
+- [Evaluation/bim_accuracy/test_accuracy.py](<Evaluation/bim_accuracy/test_accuracy.py>)  Evaluation
+- [Evaluation/CODE_WALKTHROUGH.md](<Evaluation/CODE_WALKTHROUGH.md>)  Documentation
+- [Evaluation/decisions.csv](<Evaluation/decisions.csv>)  Tabular observations or parameters
+- [Evaluation/dimensions.csv](<Evaluation/dimensions.csv>)  Tabular observations or parameters
+- [Evaluation/errors.svg](<Evaluation/errors.svg>)  Figure
+- [Evaluation/final_benchmark/benchmark.py](<Evaluation/final_benchmark/benchmark.py>)  check, sha, read, verify, geometry, csv_rows, appendix, main
+- [Evaluation/final_benchmark/CODE_WALKTHROUGH.md](<Evaluation/final_benchmark/CODE_WALKTHROUGH.md>)  Documentation
+- [Evaluation/final_benchmark/MATH_EXPLANATION.md](<Evaluation/final_benchmark/MATH_EXPLANATION.md>)  Documentation
+- [Evaluation/final_benchmark/README.md](<Evaluation/final_benchmark/README.md>)  Documentation
+- [Evaluation/final_benchmark/render.py](<Evaluation/final_benchmark/render.py>)  chart, publish
+- [Evaluation/final_benchmark/test_benchmark.py](<Evaluation/final_benchmark/test_benchmark.py>)  Bench
+- [Evaluation/MATH_EXPLANATION.md](<Evaluation/MATH_EXPLANATION.md>)  Documentation
+- [Evaluation/observations.csv](<Evaluation/observations.csv>)  Tabular observations or parameters
+- [Evaluation/paired.csv](<Evaluation/paired.csv>)  Tabular observations or parameters
+- [Evaluation/README.md](<Evaluation/README.md>)  Documentation
+- [Evaluation/results.json](<Evaluation/results.json>)  Structured data
+## Industrial pump hall
+
+- [Simulation/CODE_WALKTHROUGH.md](<Simulation/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation/hall/__init__.py](<Simulation/hall/__init__.py>)  
+- [Simulation/hall/access.py](<Simulation/hall/access.py>)  read_bounds, clearance, routes_for, audit, flight_path, flight_audit, terrain_margins, plan
+- [Simulation/hall/CODE_WALKTHROUGH.md](<Simulation/hall/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation/hall/discharge.py](<Simulation/hall/discharge.py>)  rack_boxes, route, attach_supports, check_supports
+- [Simulation/hall/equipment.py](<Simulation/hall/equipment.py>)  Machine, equipment, layout, solids, add_equipment
+- [Simulation/hall/export_hall.py](<Simulation/hall/export_hall.py>)  meshes, world, publish
+- [Simulation/hall/MATH_EXPLANATION.md](<Simulation/hall/MATH_EXPLANATION.md>)  Documentation
+- [Simulation/hall/piping.py](<Simulation/hall/piping.py>)  guid, add_piping, verify_network
+- [Simulation/hall/README.md](<Simulation/hall/README.md>)  Documentation
+- [Simulation/hall/reference.py](<Simulation/hall/reference.py>)  envelope, framed_hall, build, verify, main
+- [Simulation/hall/services.py](<Simulation/hall/services.py>)  add_services, verify_services
+- [Simulation/hall/terrain.py](<Simulation/hall/terrain.py>)  add_terrain, verify_terrain, finalize
+- [Simulation/hall/viewer.html](<Simulation/hall/viewer.html>)  
+- [Simulation/hall_v07.ifc](<Simulation/hall_v07.ifc>)  IFC model
+- [Simulation/MATH_EXPLANATION.md](<Simulation/MATH_EXPLANATION.md>)  Documentation
+- [Simulation/README.md](<Simulation/README.md>)  Documentation
+- [Simulation/simulation_validation/check_hall.py](<Simulation/simulation_validation/check_hall.py>)  shift, prepare, pose, run_case, main
+- [Simulation/simulation_validation/CODE_WALKTHROUGH.md](<Simulation/simulation_validation/CODE_WALKTHROUGH.md>)  Documentation
+- [Simulation/simulation_validation/MATH_EXPLANATION.md](<Simulation/simulation_validation/MATH_EXPLANATION.md>)  Documentation
+- [Simulation/simulation_validation/README.md](<Simulation/simulation_validation/README.md>)  Documentation
+## Mission film and visual evidence
+
+- [Blender/blender_bim/CODE_WALKTHROUGH.md](<Blender/blender_bim/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/blender_bim/MATH_EXPLANATION.md](<Blender/blender_bim/MATH_EXPLANATION.md>)  Documentation
+- [Blender/blender_bim/prepare.py](<Blender/blender_bim/prepare.py>)  cloud, primitives, extract
+- [Blender/blender_bim/README.md](<Blender/blender_bim/README.md>)  Documentation
+- [Blender/blender_bim/run.sh](<Blender/blender_bim/run.sh>)  Shell entry point
+- [Blender/blender_bim/scene.py](<Blender/blender_bim/scene.py>)  lines, show, build
+- [Blender/blender_bim/test_bim.py](<Blender/blender_bim/test_bim.py>)  TestBIM
+- [Blender/blender_evidence/CODE_WALKTHROUGH.md](<Blender/blender_evidence/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/blender_evidence/MATH_EXPLANATION.md](<Blender/blender_evidence/MATH_EXPLANATION.md>)  Documentation
+- [Blender/blender_evidence/prepare.py](<Blender/blender_evidence/prepare.py>)  build
+- [Blender/blender_evidence/README.md](<Blender/blender_evidence/README.md>)  Documentation
+- [Blender/blender_evidence/replay.py](<Blender/blender_evidence/replay.py>)  window, material, overlay, main
+- [Blender/blender_evidence/run.sh](<Blender/blender_evidence/run.sh>)  Shell entry point
+- [Blender/blender_evidence/test_evidence.py](<Blender/blender_evidence/test_evidence.py>)  Evidence
+- [Blender/blender_film/A.npy](<Blender/blender_film/A.npy>)  NumPy array
+- [Blender/blender_film/B.npy](<Blender/blender_film/B.npy>)  NumPy array
+- [Blender/blender_film/C.npy](<Blender/blender_film/C.npy>)  NumPy array
+- [Blender/blender_film/CODE_WALKTHROUGH.md](<Blender/blender_film/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/blender_film/evidence.json](<Blender/blender_film/evidence.json>)  Structured data
+- [Blender/blender_film/film.py](<Blender/blender_film/film.py>)  timeline, select_sources, valid, encode, main
+- [Blender/blender_film/Go2_BIM_07.zip](<Blender/blender_film/Go2_BIM_07.zip>)  Input archive
+- [Blender/blender_film/graphics.py](<Blender/blender_film/graphics.py>)  ink, returns, Display
+- [Blender/blender_film/layout.py](<Blender/blender_film/layout.py>)  shot
+- [Blender/blender_film/MATH_EXPLANATION.md](<Blender/blender_film/MATH_EXPLANATION.md>)  Documentation
+- [Blender/blender_film/poses.csv](<Blender/blender_film/poses.csv>)  Tabular observations or parameters
+- [Blender/blender_film/README.md](<Blender/blender_film/README.md>)  Documentation
+- [Blender/blender_film/render.py](<Blender/blender_film/render.py>)  device, title, camera, render, reframe
+- [Blender/blender_film/run.sh](<Blender/blender_film/run.sh>)  Shell entry point
+- [Blender/blender_film/sightlines.py](<Blender/blender_film/sightlines.py>)  blocked, check
+- [Blender/blender_film/test_film.py](<Blender/blender_film/test_film.py>)  FilmTests
+- [Blender/blender_film/test_framing.py](<Blender/blender_film/test_framing.py>)  FramingTests
+- [Blender/blender_film/test_graphics.py](<Blender/blender_film/test_graphics.py>)  GraphicsTests
+- [Blender/blender_film/test_layout.py](<Blender/blender_film/test_layout.py>)  project, Layout
+- [Blender/blender_film/walk.csv](<Blender/blender_film/walk.csv>)  Tabular observations or parameters
+- [Blender/blender_forward/CODE_WALKTHROUGH.md](<Blender/blender_forward/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/blender_forward/forward.py](<Blender/blender_forward/forward.py>)  axes, forward, build
+- [Blender/blender_forward/MATH_EXPLANATION.md](<Blender/blender_forward/MATH_EXPLANATION.md>)  Documentation
+- [Blender/blender_forward/README.md](<Blender/blender_forward/README.md>)  Documentation
+- [Blender/blender_forward/run.sh](<Blender/blender_forward/run.sh>)  Shell entry point
+- [Blender/blender_forward/verify.py](<Blender/blender_forward/verify.py>)  blocked
+- [Blender/blender_forward/views.py](<Blender/blender_forward/views.py>)  camera, locator, main
+- [Blender/blender_go2/check.py](<Blender/blender_go2/check.py>)  
+- [Blender/blender_go2/CODE_WALKTHROUGH.md](<Blender/blender_go2/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/blender_go2/MATH_EXPLANATION.md](<Blender/blender_go2/MATH_EXPLANATION.md>)  Documentation
+- [Blender/blender_go2/README.md](<Blender/blender_go2/README.md>)  Documentation
+- [Blender/blender_go2/rig.py](<Blender/blender_go2/rig.py>)  dae, load, plan, build
+- [Blender/blender_go2/run.sh](<Blender/blender_go2/run.sh>)  Shell entry point
+- [Blender/blender_hall/CODE_WALKTHROUGH.md](<Blender/blender_hall/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/blender_hall/hall.py](<Blender/blender_hall/hall.py>)  pose, geometry, load, summary, build
+- [Blender/blender_hall/MATH_EXPLANATION.md](<Blender/blender_hall/MATH_EXPLANATION.md>)  Documentation
+- [Blender/blender_hall/README.md](<Blender/blender_hall/README.md>)  Documentation
+- [Blender/blender_lighting/check.py](<Blender/blender_lighting/check.py>)  obstruction
+- [Blender/blender_lighting/CODE_WALKTHROUGH.md](<Blender/blender_lighting/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/blender_lighting/lighting.py](<Blender/blender_lighting/lighting.py>)  finish, style, lighting, run
+- [Blender/blender_lighting/MATH_EXPLANATION.md](<Blender/blender_lighting/MATH_EXPLANATION.md>)  Documentation
+- [Blender/blender_lighting/README.md](<Blender/blender_lighting/README.md>)  Documentation
+- [Blender/blender_lighting/run.sh](<Blender/blender_lighting/run.sh>)  Shell entry point
+- [Blender/blender_realism/check.py](<Blender/blender_realism/check.py>)  
+- [Blender/blender_realism/CODE_WALKTHROUGH.md](<Blender/blender_realism/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/blender_realism/MATH_EXPLANATION.md](<Blender/blender_realism/MATH_EXPLANATION.md>)  Documentation
+- [Blender/blender_realism/README.md](<Blender/blender_realism/README.md>)  Documentation
+- [Blender/blender_realism/realism.py](<Blender/blender_realism/realism.py>)  region, watts, shader, apply, main
+- [Blender/blender_realism/run.sh](<Blender/blender_realism/run.sh>)  Shell entry point
+- [Blender/blender_trajectory/animate.py](<Blender/blender_trajectory/animate.py>)  read, pose, apply, main
+- [Blender/blender_trajectory/CODE_WALKTHROUGH.md](<Blender/blender_trajectory/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/blender_trajectory/MATH_EXPLANATION.md](<Blender/blender_trajectory/MATH_EXPLANATION.md>)  Documentation
+- [Blender/blender_trajectory/prepare.py](<Blender/blender_trajectory/prepare.py>)  load, smooth, reconstruct, save
+- [Blender/blender_trajectory/README.md](<Blender/blender_trajectory/README.md>)  Documentation
+- [Blender/blender_trajectory/route.py](<Blender/blender_trajectory/route.py>)  panel
+- [Blender/blender_trajectory/run.sh](<Blender/blender_trajectory/run.sh>)  Shell entry point
+- [Blender/blender_trajectory/test_track.py](<Blender/blender_trajectory/test_track.py>)  Replay
+- [Blender/blender_walk/animate_walk.py](<Blender/blender_walk/animate_walk.py>)  read, bake, camera, main
+- [Blender/blender_walk/CODE_WALKTHROUGH.md](<Blender/blender_walk/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/blender_walk/gait.py](<Blender/blender_walk/gait.py>)  rot, clean, solve, fk, leg_pose, steps, foot, generate
+- [Blender/blender_walk/MATH_EXPLANATION.md](<Blender/blender_walk/MATH_EXPLANATION.md>)  Documentation
+- [Blender/blender_walk/README.md](<Blender/blender_walk/README.md>)  Documentation
+- [Blender/blender_walk/run.sh](<Blender/blender_walk/run.sh>)  Shell entry point
+- [Blender/blender_walk/test_walk.py](<Blender/blender_walk/test_walk.py>)  
+- [Blender/CODE_WALKTHROUGH.md](<Blender/CODE_WALKTHROUGH.md>)  Documentation
+- [Blender/MATH_EXPLANATION.md](<Blender/MATH_EXPLANATION.md>)  Documentation
+- [Blender/P01_GitHub.mp4](<Blender/P01_GitHub.mp4>)  Mission film (MP4)
+- [Blender/mission.png](<Blender/mission.png>)  Image
+- [Blender/README.md](<Blender/README.md>)  Documentation

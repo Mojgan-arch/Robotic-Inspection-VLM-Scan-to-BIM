@@ -1,0 +1,41 @@
+group,a,b,target,expected,action,passed
+target,original_0,original_1,P-01,TAG_MATCH,TAG_MATCH,True
+wrong asset,original_0,original_1,P-02,OTHER_ASSET,OTHER_ASSET,True
+wrong asset,original_0,original_1,P-03,OTHER_ASSET,OTHER_ASSET,True
+wrong asset,original_0,original_1,P-04,OTHER_ASSET,OTHER_ASSET,True
+partial,partial_0,original_1,P-01,REINSPECT,REINSPECT,True
+reduced,reduced_0,original_1,P-01,TAG_MATCH,TAG_MATCH,True
+wall,wall_7,original_1,P-01,REINSPECT,REINSPECT,True
+conflict,original_0,original_2,P-01,HUMAN_REVIEW,HUMAN_REVIEW,True
+duplicate,original_0,original_0,P-01,REINSPECT,REINSPECT,True
+missing,original_0,,P-01,REINSPECT,REINSPECT,True
+wrong asset,original_2,original_3,P-01,OTHER_ASSET,OTHER_ASSET,True
+target,original_2,original_3,P-02,TAG_MATCH,TAG_MATCH,True
+wrong asset,original_2,original_3,P-03,OTHER_ASSET,OTHER_ASSET,True
+wrong asset,original_2,original_3,P-04,OTHER_ASSET,OTHER_ASSET,True
+partial,partial_2,original_3,P-02,REINSPECT,REINSPECT,True
+reduced,reduced_2,original_3,P-02,TAG_MATCH,TAG_MATCH,True
+wall,wall_7,original_3,P-02,REINSPECT,REINSPECT,True
+conflict,original_2,original_4,P-02,HUMAN_REVIEW,HUMAN_REVIEW,True
+duplicate,original_2,original_2,P-02,REINSPECT,REINSPECT,True
+missing,original_2,,P-02,REINSPECT,REINSPECT,True
+wrong asset,original_4,original_5,P-01,OTHER_ASSET,OTHER_ASSET,True
+wrong asset,original_4,original_5,P-02,OTHER_ASSET,OTHER_ASSET,True
+target,original_4,original_5,P-03,TAG_MATCH,TAG_MATCH,True
+wrong asset,original_4,original_5,P-04,OTHER_ASSET,OTHER_ASSET,True
+partial,partial_4,original_5,P-03,REINSPECT,REINSPECT,True
+reduced,reduced_4,original_5,P-03,TAG_MATCH,TAG_MATCH,True
+wall,wall_7,original_5,P-03,REINSPECT,REINSPECT,True
+conflict,original_4,original_6,P-03,HUMAN_REVIEW,HUMAN_REVIEW,True
+duplicate,original_4,original_4,P-03,REINSPECT,REINSPECT,True
+missing,original_4,,P-03,REINSPECT,REINSPECT,True
+wrong asset,original_6,original_7,P-01,OTHER_ASSET,OTHER_ASSET,True
+wrong asset,original_6,original_7,P-02,OTHER_ASSET,OTHER_ASSET,True
+wrong asset,original_6,original_7,P-03,OTHER_ASSET,OTHER_ASSET,True
+target,original_6,original_7,P-04,TAG_MATCH,TAG_MATCH,True
+partial,partial_6,original_7,P-04,REINSPECT,REINSPECT,True
+reduced,reduced_6,original_7,P-04,TAG_MATCH,TAG_MATCH,True
+wall,wall_7,original_7,P-04,REINSPECT,REINSPECT,True
+conflict,original_6,original_0,P-04,HUMAN_REVIEW,HUMAN_REVIEW,True
+duplicate,original_6,original_6,P-04,REINSPECT,REINSPECT,True
+missing,original_6,,P-04,REINSPECT,REINSPECT,True

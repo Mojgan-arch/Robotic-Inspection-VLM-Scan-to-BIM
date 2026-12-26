@@ -1,0 +1,57 @@
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: scan_odom
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Map
+      Enabled: true
+      Topic:
+        Value: /map
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Alpha: 1
+    - Class: rviz_default_plugins/LaserScan
+      Name: LaserScan
+      Enabled: true
+      Topic:
+        Value: /scan
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+      Style: Points
+      Size (Pixels): 3
+    - Class: rviz_default_plugins/Path
+      Name: Estimated
+      Enabled: true
+      Topic:
+        Value: /pump01_track
+      Line Style: Billboards
+      Line Width: 0.045
+      Color: 255; 120; 0
+      Alpha: 1
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0.3
+    - Class: rviz_default_plugins/Path
+      Name: Plan
+      Enabled: true
+      Topic:
+        Value: /pump01_plan
+      Line Style: Billboards
+      Line Width: 0.1
+      Color: 0; 255; 60
+      Alpha: 1
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0.3
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Scale: 19
+      X: 9
+      Y: 6
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera

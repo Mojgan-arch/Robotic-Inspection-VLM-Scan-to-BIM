@@ -1,0 +1,17 @@
+view,arm,code,reference,match,seconds
+preflight,image,0,0,1,58.407
+preflight,memory,0,0,1,0.093
+preflight,reason,0,0,1,0.094
+preflight,both,0,0,1,0.078
+A,memory,1,1,1,0.938
+A,reason,1,1,1,0.078
+A,both,1,1,1,0.14
+A,image,1,1,1,0.094
+B,reason,1,2,0,0.875
+B,both,1,2,0,0.156
+B,image,1,2,0,0.063
+B,memory,1,2,0,0.141
+C,both,1,2,0,0.984
+C,image,1,2,0,0.078
+C,memory,1,2,0,0.156
+C,reason,1,2,0,0.078

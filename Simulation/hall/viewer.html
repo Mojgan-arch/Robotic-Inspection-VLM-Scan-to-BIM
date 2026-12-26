@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pump hall 07 · IFC review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163143;background:#ebf1f3;font:15px system-ui}header,footer{position:fixed;left:0;right:0;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 3%;background:#fffffff0}header{top:0}footer{bottom:0;font-size:13px}b{margin-right:auto}button{background:#15394a;color:white;border:0;border-radius:6px;padding:8px 13px;cursor:pointer}canvas{display:block;width:100vw;height:100dvh;touch-action:none;cursor:grab}label{cursor:pointer}input{accent-color:#057863}span{margin-left:auto;color:#496675}
+</style>
+<canvas id="view"></canvas>
+<header><b>PUMP HALL &nbsp; / &nbsp; 07</b><button id="all">Overview</button><button id="zone">Go2 zone</button><button id="top">Plan</button>
+<label><input id="shell" type="checkbox">Shell</label><label><input id="plant" type="checkbox" checked>Plant</label><label><input id="terrain" type="checkbox" checked>Platforms</label><label><input id="paths" type="checkbox">Routes</label></header>
+<footer>Drag to rotate · Shift-drag to pan · Wheel to zoom <span id="info"></span></footer>
+<script>
+const data=/*DATA*/, el=id=>document.getElementById(id), c=el('view'), g=c.getContext('webgl',{antialias:true});
+el('info').textContent=data.parts.length+' IFC products · Green ground / red X500 · Offline geometry';
+if(!g){el('info').textContent='Enable WebGL to view the model';throw Error('WebGL unavailable')}
+const program=g.createProgram();
+function shader(type,src){
+ const s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);
+ if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));
+ g.attachShader(program,s)
+}
+shader(g.VERTEX_SHADER,'attribute vec3 p,col;uniform mat3 axes;uniform vec3 center,scale;varying vec3 color;void main(){color=col;gl_Position=vec4(((p-center)*axes)*scale,1.0);}');
+shader(g.FRAGMENT_SHADER,'precision mediump float;varying vec3 color;void main(){gl_FragColor=vec4(color,1.0);}');
+g.linkProgram(program);if(!g.getProgramParameter(program,g.LINK_STATUS))throw Error(g.getProgramInfoLog(program));
+g.useProgram(program);g.enable(g.DEPTH_TEST);g.clearColor(.91,.94,.95,1);
+const groups={shell:[],terrain:[],plant:[],paths:[]}, buffers={};
+for(const [group,name,rgb,pts,faces] of data.parts){
+ const out=groups[group.toLowerCase()];
+ for(const [i,j,k] of faces){
+  const a=pts[i],b=pts[j],d=pts[k], [x,y,z]=b.map((q,t)=>q-a[t]), [u,v,w]=d.map((q,t)=>q-a[t]);
+  const nx=y*w-z*v,ny=z*u-x*w,nz=x*v-y*u;
+  const light=.67+.36*Math.abs((.3*nx-.43*ny+.85*nz)/(Math.hypot(nx,ny,nz)||1));
+  for(const pt of [a,b,d])out.push(...pt,...rgb.map(q=>q*light))
+ }
+}
+for(const line of Object.values(data.routes))for(let i=1;i<line.length;i++)for(const p of [line[i-1],line[i]])groups.paths.push(...p,.08,0,.62,.27);
+for(let i=1;i<data.flight.length;i++)for(const p of [data.flight[i-1],data.flight[i]])groups.paths.push(...p,.94,.1,.22);
+for(const [key,values] of Object.entries(groups)){
+ buffers[key]=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,buffers[key]);g.bufferData(g.ARRAY_BUFFER,new Float32Array(values),g.STATIC_DRAW)
+}
+let yaw,pitch,center,extent,drag,right,up;
+const uniform=n=>g.getUniformLocation(program,n);
+function draw(){
+ const ratio=Math.min(2,devicePixelRatio);c.width=innerWidth*ratio;c.height=innerHeight*ratio;g.viewport(0,0,c.width,c.height);
+ g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);
+ const a=Math.cos(yaw),b=Math.sin(yaw),s=Math.sin(pitch),t=Math.cos(pitch);
+ right=[a,b,0];up=[-b*s,a*s,t];
+ g.uniformMatrix3fv(uniform('axes'),false,[...right,...up,b*t,-a*t,s]);g.uniform3fv(uniform('center'),center);
+ const zoom=Math.min(c.width/1.45,c.height)*2/extent;g.uniform3f(uniform('scale'),zoom/c.width,zoom/c.height,-.02);
+ for(const key of Object.keys(groups)){
+  if(!el(key).checked)continue;
+  g.bindBuffer(g.ARRAY_BUFFER,buffers[key]);
+  for(const [name,offset] of [['p',0],['col',12]]){
+   const loc=g.getAttribLocation(program,name);g.enableVertexAttribArray(loc);g.vertexAttribPointer(loc,3,g.FLOAT,false,24,offset)
+  }
+  if(key==='paths')g.disable(g.DEPTH_TEST);
+  g.drawArrays(key==='paths'?g.LINES:g.TRIANGLES,0,groups[key].length/6);g.enable(g.DEPTH_TEST)
+ }
+}
+function preset(mode){
+ center=mode===1?[15,15,2]:[15,10,3];extent=mode===1?15:28;
+ yaw=mode===1?3.35:mode===2?0:.46;pitch=mode===2?Math.PI/2:.74;
+ el('shell').checked=false;el('plant').checked=mode!==1;el('terrain').checked=true;draw()
+}
+['all','zone','top'].forEach((id,i)=>el(id).onclick=()=>preset(i));
+document.querySelectorAll('input').forEach(box=>box.onchange=draw);
+c.onpointerdown=e=>{drag=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};
+c.onpointermove=e=>{if(!drag)return;let dx=e.clientX-drag[0],dy=e.clientY-drag[1];drag=[e.clientX,e.clientY];
+ if(e.shiftKey)center=center.map((v,i)=>v+(dy*up[i]-dx*right[i])*extent/innerHeight);
+ else{yaw-=dx*.008;pitch=Math.min(1.571,Math.max(.03,pitch+dy*.008))}draw()};
+c.onpointerup=c.onpointercancel=()=>drag=null;
+c.onwheel=e=>{e.preventDefault();extent=Math.min(70,Math.max(1.5,extent*Math.exp(e.deltaY*.001)));draw()};
+window.onresize=draw;preset(0);
+</script></html>

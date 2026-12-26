@@ -1,0 +1,96 @@
+{
+  "sources": {
+    "src/scan_bim/integrated_vlm/pipeline.py": "d20d4c7654ca164cffc69a26bf2d8b7d7ce0d7b344204e3b84b232fd3c59f1be",
+    "src/scan_bim/integrated_vlm/publish.py": "78c7d992c2b6c4b71a26553278040695111fd62dec6a2f5a96ef2b75a1d523a1",
+    "src/scan_bim/integrated_vlm/test_pipeline.py": "7b4daddff0fcbba9f73e1528970b7fcfa52b536d66d3855aa2518979e62a51c0",
+    "src/scan_bim/component_grounding/closeup.py": "91ddcdfdd7ff4a935f0f157bb2717c49db93758b2eaccd03c9b61273770a338b",
+    "src/scan_bim/component_grounding/probe.py": "53e15c63407af1170ee26abd24e42480ba03471cb1bb90fd31e96d3d6e953c49",
+    "src/scan_bim/component_grounding/relations.py": "b093847cf774237ae9f09237f1d35768c8bc1a36e2e530fe6a1a474bbc5eb5ae",
+    "src/scan_bim/component_grounding/test_release.py": "92b9e3a98fb0a12db6c91214f4fa0b493d37d9f29093ac1d228d9f019cd54425",
+    "src/scan_bim/component_grounding/topology.py": "2ca656a4ab9e08b69e3c24235194f197a8254334ca15a87e6f36024c3f665e5a",
+    "src/scan_bim/component_grounding/verify_parts.py": "4648ba5d6b72e1bebaa03640ec3f1fbc78e97d8ab337caee7718593c07951de5",
+    "src/scan_bim/robust_identity/collect_blind.py": "6cb83ba82c0b175083d7228731ba1d46562928c534afdf0cd355c93846185a24",
+    "src/scan_bim/robust_identity/policy_gate.py": "dac51705d41abe65a84360846efec9ab94df131e2fb83f12ec0b90d04dae7a79",
+    "src/scan_bim/robust_identity/repeat.py": "3359e9cd16212f4c4823b644dc03a5731361227b146886e716e60096af103d2b",
+    "src/scan_bim/robust_identity/resolve.py": "d17e6170abd7188cb0726195d4a6cd6311f7b3483ef146d595533eff1245e028",
+    "src/scan_bim/robust_identity/strokes.py": "1b73d7ca848342647888dd8607330290d11aa8076bb782557584f96815207bad",
+    "src/scan_bim/robust_identity/validate.py": "df147ef69a26c39c744f2690e09e431d66355176452683c1296907122dd29dc8",
+    "src/scan_bim/active_perception/acquire.py": "61a4e7bfb54794e4eec6973033c6bd73fa973218f9ddf37a34745803cd8a8845",
+    "src/scan_bim/active_perception/benchmark.py": "36dbcee11dc7d3dc7f4510e07f0cd99612f2103eb9c098f4d335394dcbddb969",
+    "src/scan_bim/active_perception/capture.py": "2e44f32e199d1fec95908a431c7a6ec486f336388fa2e11797eed53893a808a0",
+    "src/scan_bim/active_perception/finalize.py": "11216e873b5807425bdda058405160ae39dc86b75927b98e407eb5bd0f0c3d8d",
+    "src/scan_bim/active_perception/package_lab.py": "5c7fe01a96df8d99c340adcd130538247e4b690d20646f750ee72fb9ada102af",
+    "src/scan_bim/active_perception/plates.py": "2365177615aacac7b886c81621e1ad390f926f842f7a5eb42e93466a891fc13e",
+    "src/scan_bim/active_perception/reader.py": "45b101610ab49b79d570a28f6f72a00b117e7bca75a0ae617998c5491552b83d",
+    "src/scan_bim/active_perception/session_review.py": "85868c31506a72b0de552cd99e3616e29debbe90bb2daa434538c0e33f7bb5b7",
+    "src/scan_bim/active_perception/test_active.py": "7c0be8a812378eed75ee2ea4d6d167ec32667d20e402f7b685648a818a4b4bb9",
+    "src/scan_bim/active_perception/test_session.py": "aacd4bf5e17a77af24f164b01efdb36ce0dce5e70450241fd39e0f05a22a15a1",
+    "src/scan_bim/task_planning/hierarchy.py": "2655632db3a6f437172f95308b7e0b934d56864d09e92db1ff41c3cb0ebab7b0",
+    "src/scan_bim/task_planning/planner.py": "1385611dcabb04b3ea53310d9342ae9b978601b69f4a94588131a6f1395b7bb6",
+    "src/scan_bim/task_planning/test_planner.py": "0fc8f20d801d26a2a326fbb858abc4d514259e3e7a1a449fee41068224d78ca8",
+    "src/scan_bim/visual_reasoning/reason.py": "bb432092bd778bf1a96e26d4c6c94b76e15783ba61b8618138d9567f5ffb7d8e",
+    "src/scan_bim/visual_reasoning/review.py": "232e85bbd5fa9db2885e99fee1b017282bd6e25939b7addf5b4846d2f4e7712e",
+    "src/scan_bim/visual_reasoning/test_reason.py": "f9ab14e07697587ddec3fcd8fd1738e11b8ef103cd6c10d657df5688012715b0",
+    "src/scan_bim/inspection/inspect_plan.py": "58e76ef286537f54a831c84ab055349a4cc326fc4b85afe7852d219634dff9a3",
+    "src/scan_bim/inspection/report.py": "62776ec64610a28c04b96f77278a6b2215bec4d5d3800659ee9b803f141d9606",
+    "src/scan_bim/inspection/test_inspection.py": "a8e0cc8c83d7745963b244dd50a6d6a9247194c29a3f5f17f9a21733a441ddcb",
+    "src/scan_bim/reliability/evaluate.py": "f6446fbfcf9594b72274e7ff027eeb1d8047b957b005f0b1b18d0eb108b36bbb",
+    "src/scan_bim/reliability/policy.py": "ba6758528f97c48c680963fce434f70083d19a8c813bc8b240c6a08f614a495d",
+    "src/scan_bim/reliability/report.py": "cf7bd6df370555dfe367d36b34f90710d4ce0a51b55bf3ab37f0dac3a4d6ef85",
+    "src/scan_bim/reliability/sample.py": "06ce04cd773de6db66179d5566aaf36c0f0822e62a9bd6622c9550b4b329cbc8",
+    "src/scan_bim/reliability/stress.py": "385d089d4ae6022d88d884b41dd35d1717d2bd3be38af5c080c44639f8a72ca9",
+    "src/scan_bim/reliability/test_policy.py": "9a539df41bb67f341324dc9b7787fb0a7bedeced5e405ad7041094248821f0b7",
+    "src/scan_bim/pump_review/automated.py": "e2d4bfd73107323c4d203cf8151ea01c8411db3fb7255732bbccca38617d004f",
+    "src/scan_bim/pump_review/fusion.py": "49b6a9a5836432d964cb61334b6e25700bc107a7948e82f0d8ebcfe2fd9faca2",
+    "src/scan_bim/pump_review/parametric.py": "c8950094e3b5a25316afc2e7f26bf8f5b24189afec9f44939852dbf198010245",
+    "src/scan_bim/pump_review/render_local.py": "1727b86296b7ff0d99b5b4269e6c8962ee988133e8919f491df40c0487cca505",
+    "src/scan_bim/pump_review/review.py": "2bad1eb8017a058a05211df7a4dc5d3c789d9ab85764b0533e870cb245bdb26e",
+    "src/scan_bim/pump_review/solids.py": "7c51b47428175949d4d639fbb0179fd31cad8344cea903571b74fbeebae024da",
+    "src/scan_bim/pump_review/test_fusion.py": "3772b4c7bb3607d99a12603f94b7f0a3ad38e22bc2d4d06f235ab7b82dd93fdd",
+    "src/scan_bim/pump_review/test_geometry.py": "3111c147c5916d983aca033dba6ea219076dfdfe182826bc69ae60ec75bb7a1f",
+    "src/scan_bim/pump_review/test_local.py": "3f733a55286e0a8de351c23a821bae8168e7e76e801645122b61046829b13690",
+    "src/scan_bim/pump_review/viewer.py": "cc42e53b055bb70fbe6a0c3e01fb2c2b288af522987f73ec77d1ab8cafd3f5ea",
+    "src/scan_bim/final_validation/mission.py": "75c9be69e51e852cc44bf9af31affc9e6e3c15372c9eec61267a9021a29510ba",
+    "src/scan_bim/final_validation/score_holdout.py": "b075ef738d064b7d46581645600f04efab7320e5a1ba5e04b8c3acb7c2857c12",
+    "src/scan_bim/final_validation/test_protocol.py": "7bdaf2505634041e34f142ed1c87e1722c22625d35ca04afee70e6f365019716",
+    "ros2_ws/src/scan_bim_bringup/mission01/go2_inspection/audit_capture.py": "237fda5994b7a160a7a9724593f5e7337e8c9169c461624fd49f8556b6b57f21",
+    "ros2_ws/src/scan_bim_bringup/mission01/go2_inspection/onboard.py": "a7e06a9c546bfa6a7d71f681ec2b5010f440e289a15e5570f66f49e01624fa91",
+    "ros2_ws/src/scan_bim_bringup/mission01/go2_inspection/onboard_io.py": "784c887d7ca2e829a21b7088cd6849824be2b58e7c1794f987126f77caea901a",
+    "ros2_ws/src/scan_bim_bringup/mission01/go2_inspection/pack.py": "dd1b25b13875e34cd71c88c6fb5df2228d5e615be7065d3728f8ee36c521b82b",
+    "ros2_ws/src/scan_bim_bringup/mission01/go2_inspection/robust.py": "25b9fb450f13af6304297eaf22ea04c5399167266e54814a470623b937d8d0d5",
+    "ros2_ws/src/scan_bim_bringup/mission01/go2_inspection/test_onboard.py": "3a7cb9f1dd27e15eb34c670cdba08751cbb692334311ea9b64a47d1d91a40c84",
+    "ros2_ws/src/scan_bim_bringup/mission01/go2_inspection/test_robust.py": "1c38d624b78fb588af40d94c6cbc3526ff9da545deea581b22e5c6dadf0f238d",
+    "ros2_ws/src/scan_bim_bringup/mission01/go2_inspection/validate_missions.py": "c49348b0a6048c40693dea6ba8de9093634cad7c7a2cf3420afbc900eccee99f"
+  },
+  "development": [
+    {
+      "archive": "424da22ccbb3e290e65a29778ce2442da82089b32e97bd537bfb9757d4542b8a",
+      "episode": "guided_20261222_214855",
+      "rgb": [
+        "eaabb5889d45ae88efe736d2ed0058a24b4ff641cc623b36173ec15c73598ecb",
+        "f1d3fa2975c245be536b9b58a9796031ac58f057606339d70ca04745b5c9052d",
+        "3886056b153c53fd02acf959f6d36c31f8f9fba8a56f5f69cc15a2307a32fb72"
+      ],
+      "depth": [
+        "c15d792558c3cb7564502b9ba5881beb3ce8352686dd2e6af537d5d2535efcaa",
+        "955c839691c9a2ca1d31b6c78166ccfb95ac687d902a1acd70f530ae64eb186a",
+        "653672b86357d604f8ee773bfeeacf8a19b5ca8cbce073bab760441e86390e10"
+      ]
+    },
+    {
+      "archive": "f7627cfa57f619d72087238bd634065b01ce9f525385ea0acd397aa1c865e9f6",
+      "episode": "onboard_20261222_024105",
+      "rgb": [
+        "a712b1a516d9f6940f35b61b380c75762584804f31b52d54389d430841761c5e",
+        "72cdf1ab99092a26110f26aad70618ffc6acbb7c4aae464c9e4be49cab5a475a",
+        "b20ed7edc924bda0fe474d945225d408fab5c079fa21aae713ad2a4391c89dca"
+      ],
+      "depth": [
+        "b4b51102abd0a6702fd9f6bb7e48c899a07ca30ac0224d7b9ef16d5c3292e5b5",
+        "7503bda790c883d915bb107cf56f0f64222df4a170c0f02d85301f5e5cb5e9d4",
+        "a7304320f6fa4ea3b0ff8aa563462330138c19d31e4d57006d01434eb9d9b67a"
+      ]
+    }
+  ],
+  "model": "a1b29c246319cdcb1f3842f36d29f198f737c0cf516ba1bcba34b1b974e87980"
+}

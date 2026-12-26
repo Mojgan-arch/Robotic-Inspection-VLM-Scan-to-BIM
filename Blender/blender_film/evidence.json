@@ -1,0 +1,477 @@
+{
+  "events": [
+    {
+      "id": 0,
+      "frame": 1,
+      "source": "choice_00",
+      "stamp": 277803000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 1,
+      "frame": 99,
+      "source": "choice_01",
+      "stamp": 304340000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 2,
+      "frame": 194,
+      "source": "choice_02",
+      "stamp": 330393000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 3,
+      "frame": 268,
+      "source": "choice_03",
+      "stamp": 350953000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_LEFT14",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 4,
+      "frame": 371,
+      "source": "choice_04",
+      "stamp": 378630000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 5,
+      "frame": 464,
+      "source": "choice_05",
+      "stamp": 404074000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 6,
+      "frame": 489,
+      "source": "choice_06",
+      "stamp": 412507000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 7,
+      "frame": 586,
+      "source": "choice_07",
+      "stamp": 438732000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 8,
+      "frame": 677,
+      "source": "choice_08",
+      "stamp": 463720000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 9,
+      "frame": 747,
+      "source": "choice_09",
+      "stamp": 483343000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "wall",
+      "outcome": "executed"
+    },
+    {
+      "id": 10,
+      "frame": 758,
+      "source": "choice_10",
+      "stamp": 488447000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 11,
+      "frame": 770,
+      "source": "choice_11",
+      "stamp": 493500000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "wall",
+      "outcome": "executed"
+    },
+    {
+      "id": 12,
+      "frame": 777,
+      "source": "choice_12",
+      "stamp": 497548000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 13,
+      "frame": 861,
+      "source": "choice_13",
+      "stamp": 520557000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "obstacle"
+    },
+    {
+      "id": 14,
+      "frame": 902,
+      "source": "choice_14",
+      "stamp": 532935000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_LEFT28",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 15,
+      "frame": 946,
+      "source": "choice_15",
+      "stamp": 546155000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_RIGHT28",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 16,
+      "frame": 988,
+      "source": "choice_16",
+      "stamp": 558710000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "obstacle"
+    },
+    {
+      "id": 17,
+      "frame": 993,
+      "source": "choice_17",
+      "stamp": 562102000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_LEFT28",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 18,
+      "frame": 1037,
+      "source": "choice_18",
+      "stamp": 575351000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_RIGHT28",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 19,
+      "frame": 1081,
+      "source": "choice_19",
+      "stamp": 588418000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 20,
+      "frame": 1168,
+      "source": "choice_20",
+      "stamp": 612159000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 21,
+      "frame": 1264,
+      "source": "choice_21",
+      "stamp": 638490000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 22,
+      "frame": 1289,
+      "source": "choice_22",
+      "stamp": 646657000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_LEFT28",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 23,
+      "frame": 1324,
+      "source": "choice_23",
+      "stamp": 657815000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_RIGHT28",
+      "cue": "clear_floor",
+      "outcome": "obstacle"
+    },
+    {
+      "id": 24,
+      "frame": 1346,
+      "source": "choice_24",
+      "stamp": 665319000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_LEFT14",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 25,
+      "frame": 1442,
+      "source": "choice_25",
+      "stamp": 691607000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 26,
+      "frame": 1456,
+      "source": "choice_26",
+      "stamp": 697092000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 27,
+      "frame": 1467,
+      "source": "choice_27",
+      "stamp": 702035000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_LEFT28",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 28,
+      "frame": 1570,
+      "source": "choice_28",
+      "stamp": 730098000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "pump",
+      "outcome": "executed"
+    },
+    {
+      "id": 29,
+      "frame": 1582,
+      "source": "choice_29",
+      "stamp": 735061000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "pump",
+      "outcome": "executed"
+    },
+    {
+      "id": 30,
+      "frame": 1593,
+      "source": "choice_30",
+      "stamp": 740116000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "pump",
+      "outcome": "executed"
+    },
+    {
+      "id": 31,
+      "frame": 1604,
+      "source": "choice_31",
+      "stamp": 745162000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "CHECK",
+      "cue": "pump",
+      "outcome": "P-01"
+    },
+    {
+      "id": 32,
+      "frame": 1676,
+      "source": "choice_32",
+      "stamp": 752982000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_RIGHT",
+      "cue": "pump",
+      "outcome": "selected"
+    },
+    {
+      "id": 33,
+      "frame": 1690,
+      "source": "choice_33",
+      "stamp": 170225140000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 34,
+      "frame": 1719,
+      "source": "choice_34",
+      "stamp": 170234631000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "pump",
+      "outcome": "executed"
+    },
+    {
+      "id": 35,
+      "frame": 1730,
+      "source": "choice_35",
+      "stamp": 170239727000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "CHECK",
+      "cue": "pump",
+      "outcome": "P-01"
+    },
+    {
+      "id": 36,
+      "frame": 1802,
+      "source": "choice_36",
+      "stamp": 170247186000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_RIGHT",
+      "cue": "pump",
+      "outcome": "executed"
+    },
+    {
+      "id": 37,
+      "frame": 1816,
+      "source": "choice_37",
+      "stamp": 170252923000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 38,
+      "frame": 1849,
+      "source": "choice_38_retry1",
+      "stamp": 170264849000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_RIGHT",
+      "cue": "pump",
+      "outcome": "executed"
+    },
+    {
+      "id": 39,
+      "frame": 1866,
+      "source": "choice_39",
+      "stamp": 170271016000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "MOVE_FORWARD",
+      "cue": "clear_floor",
+      "outcome": "executed"
+    },
+    {
+      "id": 40,
+      "frame": 1891,
+      "source": "choice_40",
+      "stamp": 170279466000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "pump",
+      "outcome": "executed"
+    },
+    {
+      "id": 41,
+      "frame": 1904,
+      "source": "choice_41",
+      "stamp": 170285002000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "pump",
+      "outcome": "executed"
+    },
+    {
+      "id": 42,
+      "frame": 1914,
+      "source": "choice_42",
+      "stamp": 170289588000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "LOOK_LEFT",
+      "cue": "pump",
+      "outcome": "executed"
+    },
+    {
+      "id": 43,
+      "frame": 1925,
+      "source": "choice_43",
+      "stamp": 170294449000000,
+      "model": "qwen3-vl:4b-instruct",
+      "action": "CHECK",
+      "cue": "pump",
+      "outcome": "P-01"
+    }
+  ],
+  "scans": [
+    {
+      "letter": "A",
+      "start": 1604,
+      "end": 1675,
+      "rgb_ns": 747781000000,
+      "lidar_ns": 747700000000,
+      "tag": "P-01",
+      "returns": 6100
+    },
+    {
+      "letter": "B",
+      "start": 1730,
+      "end": 1801,
+      "rgb_ns": 170242314000000,
+      "lidar_ns": 170242300000000,
+      "tag": "P-01",
+      "returns": 6125
+    },
+    {
+      "letter": "C",
+      "start": 1925,
+      "end": 1996,
+      "rgb_ns": 170297028000000,
+      "lidar_ns": 170297000000000,
+      "tag": "P-01",
+      "returns": 6187
+    }
+  ],
+  "cut": 1690,
+  "state": "COMPLETE",
+  "identity": "TAG_MATCH",
+  "approval": false
+}

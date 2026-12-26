@@ -1,0 +1,7 @@
+*.png binary
+*.npz binary
+*.npy binary
+*.zip binary
+*.mp4 binary
+*.ifc -text
+*.sh text eol=lf

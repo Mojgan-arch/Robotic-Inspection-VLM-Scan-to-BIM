@@ -1,0 +1,123 @@
+{
+  "A": {
+    "png": "eb2253cd063c76d9aeedc8e141b50538343299c8ffb94943293e820d99affad2",
+    "npz": "d8c982f4f2dbdf207ab5b73e8cd626a368bb50deb229e2277d694ad6886f428a",
+    "boxes": {
+      "base": [
+        89,
+        251,
+        477,
+        327
+      ],
+      "pump_casing": [
+        166,
+        66,
+        310,
+        270
+      ],
+      "drive_housing": [
+        294,
+        125,
+        440,
+        265
+      ],
+      "shaft_or_coupling": null,
+      "side_connector": [
+        102,
+        95,
+        199,
+        182
+      ],
+      "upper_connector": [
+        200,
+        40,
+        265,
+        90
+      ]
+    }
+  },
+  "B": {
+    "png": "eb0bd8212073cffe07fc0f2f7042e329562aa3e262575ad99458576f53823062",
+    "npz": "ac0d0d135af4a65c84228afdd8e1cb5337f309db350fa6b0563b23010452d391",
+    "boxes": {
+      "base": [
+        0,
+        260,
+        530,
+        341
+      ],
+      "pump_casing": [
+        96,
+        39,
+        237,
+        279
+      ],
+      "drive_housing": [
+        267,
+        100,
+        471,
+        273
+      ],
+      "shaft_or_coupling": [
+        232,
+        134,
+        286,
+        175
+      ],
+      "side_connector": [
+        0,
+        85,
+        104,
+        180
+      ],
+      "upper_connector": [
+        134,
+        8,
+        211,
+        60
+      ]
+    }
+  },
+  "C": {
+    "png": "f237ed85f8bb18e27b24e41834d722c3a8b5aaa9d37d277052c360b5f8305065",
+    "npz": "73d15efc2c29885b6f251f258cc0b7b8ae1a111fb2705918837a6b8d081216b9",
+    "boxes": {
+      "base": [
+        3,
+        259,
+        568,
+        316
+      ],
+      "pump_casing": [
+        94,
+        81,
+        248,
+        272
+      ],
+      "drive_housing": [
+        264,
+        100,
+        492,
+        273
+      ],
+      "shaft_or_coupling": [
+        218,
+        143,
+        272,
+        180
+      ],
+      "side_connector": [
+        54,
+        129,
+        105,
+        196
+      ],
+      "upper_connector": [
+        153,
+        49,
+        218,
+        87
+      ]
+    }
+  }
+}

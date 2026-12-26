@@ -1,0 +1,249 @@
+{
+  "method": "phase64",
+  "support": {
+    "base": {
+      "original": {
+        "cells": 12723,
+        "common": 4401,
+        "shared": 0.3459089837302523
+      },
+      "centered": {
+        "cells": 10451,
+        "common": 5079,
+        "shared": 0.48598220266003256
+      },
+      "median": 0.476238147827303,
+      "minimum": 0.3430582714118107,
+      "maximum": 0.4862455669510208,
+      "passes": 64,
+      "supported": true
+    },
+    "pump_casing": {
+      "original": {
+        "cells": 13054,
+        "common": 7941,
+        "shared": 0.6083192891067872
+      },
+      "centered": {
+        "cells": 11885,
+        "common": 8153,
+        "shared": 0.6859907446360959
+      },
+      "median": 0.6458268564331011,
+      "minimum": 0.4314589974903344,
+      "maximum": 0.722004765146358,
+      "passes": 64,
+      "supported": true
+    },
+    "drive_housing": {
+      "original": {
+        "cells": 19541,
+        "common": 12890,
+        "shared": 0.6596387083567883
+      },
+      "centered": {
+        "cells": 16013,
+        "common": 13345,
+        "shared": 0.8333853743833135
+      },
+      "median": 0.8164293907909885,
+      "minimum": 0.5689085892622914,
+      "maximum": 0.8468041501216856,
+      "passes": 64,
+      "supported": true
+    },
+    "shaft_or_coupling": {
+      "original": {
+        "cells": 428,
+        "common": 147,
+        "shared": 0.34345794392523366
+      },
+      "centered": {
+        "cells": 404,
+        "common": 147,
+        "shared": 0.36386138613861385
+      },
+      "median": 0.3608385370205174,
+      "minimum": 0.30260047281323876,
+      "maximum": 0.39528795811518325,
+      "passes": 64,
+      "supported": true
+    },
+    "side_connector": {
+      "original": {
+        "cells": 2266,
+        "common": 1565,
+        "shared": 0.6906443071491615
+      },
+      "centered": {
+        "cells": 2157,
+        "common": 1515,
+        "shared": 0.7023643949930459
+      },
+      "median": 0.7358582568986933,
+      "minimum": 0.6630004399472064,
+      "maximum": 0.7922616305849839,
+      "passes": 64,
+      "supported": true
+    },
+    "upper_connector": {
+      "original": {
+        "cells": 1241,
+        "common": 810,
+        "shared": 0.6526994359387591
+      },
+      "centered": {
+        "cells": 1143,
+        "common": 824,
+        "shared": 0.7209098862642169
+      },
+      "median": 0.7133916051888023,
+      "minimum": 0.6121308858739026,
+      "maximum": 0.784,
+      "passes": 64,
+      "supported": true
+    }
+  },
+  "episode": "guided_20261223_170637",
+  "model": "qwen3-vl:4b",
+  "frames": [
+    {
+      "station": "scan_A",
+      "stamp": 747781000000,
+      "sha": "8d546b7557a6f2779d1b40f56d964199fbbac084128c93a9071af521e3803741",
+      "camera": [
+        17.135427243289836,
+        11.892607977818557,
+        0.5032329983501287
+      ],
+      "pedestal": [
+        15.43857351411715,
+        10.48195443503655,
+        0.34666083037073786
+      ],
+      "tag": null,
+      "trials": [
+        {
+          "raw": "P-01",
+          "tag": "P-01",
+          "seconds": 62.2659674
+        },
+        {
+          "raw": "p-01",
+          "tag": null,
+          "seconds": 2.3492545
+        },
+        {
+          "raw": "p-01",
+          "tag": null,
+          "seconds": 2.6877158
+        }
+      ]
+    },
+    {
+      "station": "scan_B",
+      "stamp": 170242314000000,
+      "sha": "de3c0bb3d2101507e5d0b65de097e015318f559a842d19232fdf3ba8db9f237c",
+      "camera": [
+        16.702425275078152,
+        11.73254477656516,
+        0.5060117757431369
+      ],
+      "pedestal": [
+        15.439125343816618,
+        10.477292891624431,
+        0.34477597376358926
+      ],
+      "tag": "P-01",
+      "trials": [
+        {
+          "raw": "P-01",
+          "tag": "P-01",
+          "seconds": 2.7357871
+        },
+        {
+          "raw": "P-01",
+          "tag": "P-01",
+          "seconds": 1.7725637
+        },
+        {
+          "raw": "P-01",
+          "tag": "P-01",
+          "seconds": 1.822036
+        }
+      ]
+    },
+    {
+      "station": "scan_C",
+      "stamp": 170297028000000,
+      "sha": "a2b091ab986a9163db6d54539c02bbc2c8c7df7bde420ab5f90b09117344bd68",
+      "camera": [
+        16.365184621065275,
+        11.622081073661976,
+        0.5059900470955948
+      ],
+      "pedestal": [
+        15.430693840440973,
+        10.385067377520025,
+        0.34790843502026997
+      ],
+      "tag": "P-01",
+      "trials": [
+        {
+          "raw": "P-01",
+          "tag": "P-01",
+          "seconds": 2.7325287
+        },
+        {
+          "raw": "P-01",
+          "tag": "P-01",
+          "seconds": 2.0478399
+        },
+        {
+          "raw": "P-01",
+          "tag": "P-01",
+          "seconds": 1.640731
+        }
+      ]
+    }
+  ],
+  "geometry": {
+    "base": {
+      "cells": 12723,
+      "shared": 0.3459089837302523
+    },
+    "pump_casing": {
+      "cells": 13054,
+      "shared": 0.6083192891067872
+    },
+    "drive_housing": {
+      "cells": 19541,
+      "shared": 0.6596387083567883
+    },
+    "shaft_or_coupling": {
+      "cells": 428,
+      "shared": 0.34345794392523366
+    },
+    "side_connector": {
+      "cells": 2266,
+      "shared": 0.6906443071491615
+    },
+    "upper_connector": {
+      "cells": 1241,
+      "shared": 0.6526994359387591
+    }
+  },
+  "vlm": {
+    "base": "VISIBLE",
+    "pump_casing": "VISIBLE",
+    "drive_housing": "VISIBLE",
+    "shaft_or_coupling": "VISIBLE",
+    "side_connector": "VISIBLE",
+    "upper_connector": "VISIBLE",
+    "action": "COMPLETE",
+    "reason": "P-01 label visible in all three images (matches in two views), and all six components are visually supported in the images."
+  },
+  "tag_status": "TAG_MATCH",
+  "visual_disposition": "COMPLETE",
+  "formal_approval": false
+}

@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Go2 | Spatial memory</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#162f32;font:16px/1.5 system-ui}main{max-width:1220px;margin:auto;padding:4vw}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}small,b,button{font:600 13px monospace;letter-spacing:.04em}small{color:#17665c}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.05em;margin:4px 0 18px}button{border:1px solid #b5c5c2;border-radius:6px;padding:12px;background:white;color:inherit;cursor:pointer}button[aria-pressed=true]{background:#14645c;color:white}section{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;margin:20px 0}article{padding:20px;background:white;border-radius:14px;border:1px solid #dae2df}svg,img{width:100%;display:block;border-radius:8px;margin:14px 0}svg{background:#102e34}p{margin:8px 0}#parts,footer{font-size:14px;color:#496365}#parts{border-top:1px solid #ddd;padding-top:10px}#summary{font-size:21px;font-weight:650} @media(max-width:800px){section{grid-template-columns:1fr}}
+</style>
+<main><header><small>GO2 &nbsp; / &nbsp; MISSION 01 &nbsp; / &nbsp; OFFLINE REPLAY</small><small>21 DEC 2026</small></header>
+<h1>Semantic spatial memory</h1><nav id="tabs"></nav>
+<section><article><b>ESTIMATED ROUTE &nbsp; / &nbsp; METRES</b>
+<svg id="map" viewBox="0 0 550 426" aria-label="Estimated route and camera observations"></svg>
+<small>Mint · estimated track &nbsp; / &nbsp; White · cameras &nbsp; / &nbsp; Amber · candidate</small>
+<p id="summary"></p><p id="prior"></p></article>
+<article><header><b id="frame"></b><small id="decision"></small></header><img id="photo" alt="Recorded Go2 camera frame"><p id="cue"></p><p id="parts"></p><p id="location"></p></article></section>
+<footer>Nominal bypass frame · 0.5 m cells · Camera positions are approximate. <span>Recorded VLM suggestions only · No motion commands</span></footer></main>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), X=x=>34+x*24,Y=y=>507-y*24;
+function show(i){
+const s=data.items[i],v=s.view,g=s.targets[0],track=data.track.filter(r=>r[0]<=v.stamp_ns);
+[...el('tabs').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+let a='';
+for(let x=0;x<=20;x+=2)a+='<path stroke="#28484e" d="M'+X(x)+' 20v380"/><text fill="#a2bcba" font-size="11" x="'+X(x)+'" y="416">'+x+'</text>';
+for(let y=5;y<=19;y+=2)a+='<path stroke="#28484e" d="M28 '+Y(y)+'h502"/><text fill="#a2bcba" font-size="11" x="5" y="'+Y(y)+'">'+y+'</text>';
+for(const {cell:[x,y],entries} of s.cells)a+='<rect fill="'+(entries>1?'#307873':'#235456')+'" x="'+X(x/2)+'" y="'+Y((y+1)/2)+'" width="12" height="12"/>';
+a+='<polyline stroke="#62e7c7" stroke-width="2.4" fill="none" points="'+track.map(r=>X(r[1])+','+Y(r[2])).join(' ')+'"/>';
+if(g){let [x,y]=g.median_m;a+='<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="7" fill="#ffb057"/><text x="'+(X(x)+14)+'" y="'+Y(y)+'" fill="#ffce91">Pump candidate</text>'}
+data.items.slice(0,i+1).forEach(({view:w},j)=>{let [x,y]=w.camera_xy;a+='<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="'+(i===j?6:3)+'" fill="white"/><text x="'+(X(x)-5)+'" y="'+(Y(y)-12)+'" fill="white" font-size="12">'+(j?w.id:'Start')+'</text>'});
+el('map').innerHTML=a;
+el('photo').src='data:image/png;base64,'+s.src;
+el('frame').textContent=v.id.toUpperCase()+' / '+(v.stamp_ns/1e9).toFixed(2)+' s';
+el('decision').textContent=v.decision.action;
+el('cue').textContent=v.decision.cue;
+el('summary').textContent=s.cells.length+' cells visited · '+s.cells.filter(c=>c.entries>1).length+' re-entered';
+el('prior').textContent='Prior views in memory: '+(s.prior.prior_views.join(', ')||'none');
+el('parts').textContent='Model labels: '+(v.parts.map(p=>p.name).join(' · ')||'none');
+el('location').textContent=g?'Surface estimate XYZ: '+g.median_m.map(n=>n.toFixed(2)).join(', ')+' m. Views: '+g.views.join(', ')+'. Asset ID unverified.':'No pump observation yet.';
+}
+data.items.forEach(({view:v},i)=>{let b=document.createElement('button');b.textContent=(i?'View ':'')+v.id;b.onclick=()=>show(i);el('tabs').appendChild(b)});show(3);
+</script></html>

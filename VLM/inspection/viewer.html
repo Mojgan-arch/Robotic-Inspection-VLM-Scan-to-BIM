@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Go2 · Inspection planner</title><style>
+*{box-sizing:border-box}body{max-width:1220px;margin:auto;padding:3vw;background:#f3f5f2;color:#12383a;font:16px/1.5 system-ui}
+header,small,button,th{font:600 13px/1.45 monospace}header{display:flex;justify-content:space-between}h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.05em;margin:12px 0}
+aside{background:#ffebbe;padding:16px;border-radius:12px}main{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+article,section{background:white;border-radius:16px;padding:20px;min-width:0}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 3px;text-align:left;border-bottom:1px solid #e3ebe6}
+.y{color:#006651;background:#d3f5e8}.n{background:#fff1d9;color:#724110}td:first-child{text-transform:capitalize}button{cursor:pointer;border:1px solid #adbcb8;padding:8px;margin:3px;border-radius:6px;color:inherit;background:white}button.active{background:#104849;color:white}
+svg{background:#102e34;border-radius:10px;width:100%;margin-top:12px}p{margin:8px 0}small{color:#36635d}#photos{display:flex;gap:2%;margin:12px 0}img{width:32%;border-radius:8px}h2{font-size:20px;margin:4px 0 12px}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+</style>
+<header>MISSION 01 / GO2 <span>OFFLINE · CAMERA PLANNING</span></header>
+<h1>Inspection evidence &amp; next views</h1>
+<aside><b>Identity pending.</b> Check a legible tag or an independent inventory reference before attributing findings to Pump 01. No camera position has been approved for execution.</aside>
+<main><article><h2>Component evidence</h2><table><thead><tr><th>Component</th><th>A</th><th>B</th><th>C</th><th>Multi</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="summary"></p><small>A–C · compatible box overlap, highlighted at 60%. Multi · fraction of recorded voxels seen in two or more views, highlighted at 30%.</small>
+<h2>Recorded images · A / B / C</h2><div id="photos"></div><small>Support requires two highlighted views and sufficient multi-view overlap. No defect or identity conclusion is implied.</small>
+</article><article><h2>Proposed camera positions</h2><div id="tabs"></div><label><input id="fixed" type="checkbox"> Use recorded camera height (geometric alternative)</label>
+<svg id="map" viewBox="0 0 540 380"></svg>
+<small>Top view · white A–C recorded cameras · amber proposed camera · mint focus point. The rectangle approximates the base.</small>
+<p id="angles"></p><p id="aim"></p><p id="question"></p><small id="metric"></small></article></main>
+<section>Coordinates are relative to the pedestal front midpoint in metres. Positive azimuth moves the camera to the right from the front. Negative elevation places the camera below the target. Matching height does not verify lens pitch. Visibility estimates apply only to recorded geometry. Check reachability, occlusions and camera height separately.</section>
+<script>
+const data=@DATA, el=id=>document.getElementById(id), pct=n=>Math.round(n*100)+'%',nameOf=p=>p.name.replaceAll('_',' ');
+let todo=data.parts.filter(p=>!p.supported);
+for(let p of data.parts){
+ let tr=el('rows').insertRow();tr.insertCell().textContent=nameOf(p)+(p.supported?' ✓':'');
+ [...p.boxes,p.overlap].forEach((v,i)=>{let c=tr.insertCell();c.textContent=pct(v);c.className=v>=(i===3?.30:.6)?'y':'n'});
+}
+el('summary').textContent=(data.parts.length-todo.length)+' supported · '+todo.length+' need another view';
+for(let s of data.photos){let im=document.createElement('img');im.src='data:image/png;base64,'+s;im.alt='Recorded view';el('photos').appendChild(im)}
+const X=x=>270+108*x,Y=y=>145-108*y;
+let current=0;el("fixed").onchange=()=>show(current);
+function show(i){
+ current=i;
+ let p=todo[i],c=el('fixed').checked?p.fixed:p.options[p.index];
+ [...el('tabs').children].forEach((b,j)=>b.className=i===j?'active':'');
+ let svg='<rect x="129" y="37" width="282" height="108" rx="4" fill="#25545a" stroke="#719698"/><text x="238" y="29" fill="white">REAR</text><text x="245" y="166" fill="white">FRONT</text>';
+ data.prior_cameras_m.forEach(([x,y],j)=>svg+='<circle fill="white" cx="'+X(x)+'" cy="'+Y(y)+'" r="6"/><text fill="white" x="'+(X(x)-5)+'" y="'+(Y(y)+22)+'">'+'ABC'[j]+'</text>');
+ el('angles').textContent='Manual review required';el('aim').textContent='';el('metric').textContent='';
+ if(c){let [x,y]=c.eye_m,[u,v]=c.aim_m;
+ svg+='<line stroke="#ffc561" stroke-width="3" x1="'+X(x)+'" y1="'+Y(y)+'" x2="'+X(u)+'" y2="'+Y(v)+'"/><circle fill="#ffc561" cx="'+X(x)+'" cy="'+Y(y)+'" r="9"/><circle fill="#51eebe" cx="'+X(u)+'" cy="'+Y(v)+'" r="8"/>';
+ el('angles').textContent='Azimuth '+c.az+'° · elevation '+c.elevation+'° · range 1.5 m';
+ el('aim').textContent='Camera XYZ ('+c.eye_m.join(', ')+') → target ('+c.aim_m.join(', ')+') m';
+ el('metric').textContent=(el('fixed').checked?'Height-constrained geometry':p.selector)+' · projected visibility '+pct(c.visible)+' · angular novelty '+c.novel_deg+'°';}
+ el('question').textContent=p.question;el('map').innerHTML=svg;
+}
+todo.forEach((p,i)=>{let b=document.createElement('button');b.textContent=nameOf(p);b.onclick=()=>show(i);el('tabs').appendChild(b)});if(todo.length)show(0)
+</script></html>

@@ -1,0 +1,16 @@
+[
+  {
+    "archive": "",
+    "reviewer": "",
+    "independent_capture": false,
+    "target": null,
+    "visible": {
+      "base": null,
+      "pump_casing": null,
+      "drive_housing": null,
+      "shaft_or_coupling": null,
+      "side_connector": null,
+      "upper_connector": null
+    }
+  }
+]

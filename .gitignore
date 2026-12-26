@@ -1,0 +1,9 @@
+.work/
+.venv/
+__pycache__/
+*.pyc
+*.blend
+*.blend1
+*.log
+.env
+P01_Master.mp4
