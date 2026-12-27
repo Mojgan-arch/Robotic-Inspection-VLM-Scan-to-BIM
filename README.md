@@ -101,3 +101,8 @@ The offline replay uses the [original capture archive](Robotics/onboard.zip) and
 [Simulation assets](Simulation%20Rviz_Gazebo/) · [Film production](Simulation%20Blender/) · [Code walkthrough](CODE_WALKTHROUGH.md) · [Mathematics](MATH_EXPLANATION.md)
 
 [Read the measurement methods, results and limitations in DETAILS.md](DETAILS.md)
+
+## Limitations
+
+This development benchmark uses one resumed simulation. The same scene informed refinement and evaluation. Wall geometry supplied registration controls. The east wall band had a 376 mm 95th-percentile residual, so the component errors should not be interpreted as whole-building accuracy. Flow direction, downstream piping and hardware operation remain unverified. A useful next test would repeat acquisition in an unseen layout with independently labelled assets.
+
